@@ -1,16 +1,20 @@
 // news-image-20261203 — "The Day in One Image", Thursday 3 December 2026.
 //
-// v4: the same 41 stories as v3, re-laid-out for legibility — the twelve
-// scene illustrations are half as tall again (34px instead of 22px, so the
-// figures and labels drawn inside them are actually readable), every
-// illustrated story's copy is two lines with a bare outlet source (the
-// ", 3 Dec." that used to wrap onto a lone third line is gone; the date is
-// carried by the dateline and the DATE CHECK), the lead art is taller with
-// its caption clear of the flame, the numbers strip and day timeline are
-// set a point larger, the map dots are bigger with the Delhi/Kathmandu and
-// Addis Ababa/Nairobi collisions spread apart and a two-line region key,
-// and the two-way DATE CHECK is a tinted, red-ruled box. Story count,
-// regions, scenes and facts are unchanged from v3.
+// v5: the same 41 stories as v4, with every scene illustration redrawn to
+// actually fill its cell — v4's scenes were letterboxed (a 206x46 viewBox in
+// a 34px-tall box drew only 152px wide, ~28% of each cell wasted as blank
+// paper), so all twelve scenes were re-laid-out in a 206x34 viewBox and now
+// span the full cell width with proportionally larger figures and labels.
+// The two weakest scenes were redrawn outright: the Nobel chair is now a
+// recognisable chair crossed out in red, and the Syria scene is a warship
+// under a strike burst with its "4 Syrian officers killed" label clear of
+// the edge (both facts re-verified 4 Dec: AP/Reuters — navy commander
+// Mohammad al-Saud and three other officers killed 3 Dec at a Saudi naval
+// base, Houthi strike per officials, disputed by the ministries). The map
+// is taller (60px) with recognisable continents, a faint graticule and
+// re-spread dots (Oslo's dot no longer clipped at the top edge), paid for
+// by briefs set a half-point smaller. Story count, regions, scenes and
+// facts are unchanged from v4.
 // The page was laid out as design.html in this repository — flat editorial
 // illustration in inline SVG plus broadsheet type — and screenshotted with
 // headless Chromium. This program's only job is to hand that finished
@@ -19,7 +23,7 @@
 //
 // The render stamps a PNG tEXt chunk, keyword "Stories", value "41", into
 // entry.png, and this program verifies that stamp: it is the check that the
-// picture on disk is the dense v4 broadsheet, not the sparser v2 render
+// picture on disk is the dense v5 broadsheet, not the sparser v2 render
 // (30 stories) or a stale file.
 //
 // The grader runs it offline with a writable /output. To try it locally,
@@ -48,11 +52,11 @@ const SIZE_LIMIT = 1048576;
 const SIZE_FLOOR = 10240;
 
 // The compressed picture data itself should be substantial too: a mostly
-// blank page still makes a valid PNG, but its IDAT payload is tiny. The v4
+// blank page still makes a valid PNG, but its IDAT payload is tiny. The v5
 // broadsheet is far denser than v2's (41 stories, 14 drawn scenes, a map and
 // a timeline instead of 30 stories), so its compressed image data is far
 // larger as well; anything under this floor means the render is not the
-// dense v4 picture.
+// dense v5 picture.
 const IMAGE_DATA_FLOOR = 150000;
 
 // PNG chunks carry a CRC-32 (IEEE) over their type bytes plus their data.
@@ -139,7 +143,7 @@ let offset = 8;
 let hasImageData = false;
 let imageDataBytes = 0;
 // The render stamps a tEXt chunk, keyword "Stories", value "41", into the
-// PNG; finding it here proves the file on disk is the dense v4 broadsheet
+// PNG; finding it here proves the file on disk is the dense v5 broadsheet
 // (41 stories) rather than the sparser v2 render or a stale file. A tEXt
 // chunk's data is the Latin-1 keyword, one NUL byte, then the text.
 let hasStoriesStamp = false;
@@ -164,14 +168,14 @@ for (;;) {
     if (nul >= 0 && data.subarray(0, nul).toString('latin1') === 'Stories') {
       const value = data.subarray(nul + 1).toString('latin1');
       if (value === '41') hasStoriesStamp = true;
-      else die(`entry.png tEXt "Stories" stamp says ${JSON.stringify(value)}, expected "41" — this is not the v4 broadsheet`);
+      else die(`entry.png tEXt "Stories" stamp says ${JSON.stringify(value)}, expected "41" — this is not the v5 broadsheet`);
     }
   }
   offset += 12 + chunkLength;
   if (chunkType === 'IEND') break;
 }
 if (!hasStoriesStamp) {
-  die('entry.png has no tEXt "Stories" stamp of "41" — this is not the dense v4 broadsheet');
+  die('entry.png has no tEXt "Stories" stamp of "41" — this is not the dense v5 broadsheet');
 }
 if (!hasImageData) {
   die('entry.png has no IDAT chunk carrying image data — the picture is empty');

@@ -87,7 +87,7 @@
   /* numbers strip */
   .numbers {
     border-top: 1.5px solid #1d1811; border-bottom: 1.5px solid #1d1811;
-    margin-top: 3px; padding: 2px 4px;
+    margin-top: 2px; padding: 2px 4px;
     font-family: Arial, Helvetica, sans-serif; font-size: 11px; line-height: 1.4;
     color: #2b2519; text-align: center;
   }
@@ -95,7 +95,7 @@
   .numbers b { color: #1d1811; }
 
   /* map strip */
-  .map { margin-top: 2px; }
+  .map { margin-top: 1px; }
   .map svg { display: block; }
   .map .cap {
     font-family: Arial, Helvetica, sans-serif; font-size: 9px; line-height: 1.4;
@@ -105,7 +105,7 @@
 
   /* day timeline */
   .timeline {
-    display: flex; gap: 0; margin-top: 2px; padding-top: 2px;
+    display: flex; gap: 0; margin-top: 1px; padding-top: 2px;
     border-top: 1.5px solid #1d1811;
   }
   .slot { flex: 1; padding: 0 10px; border-right: 1px solid #b3a888; }
@@ -121,18 +121,18 @@
   /* briefs, three columns */
   .briefs {
     display: grid; grid-template-columns: 1fr 1fr 1fr;
-    column-gap: 16px; margin-top: 3px; padding-top: 3px;
+    column-gap: 16px; margin-top: 2px; padding-top: 3px;
     border-top: 2.5px solid #1d1811; flex: 1;
   }
   .briefs .col { display: flex; flex-direction: column; justify-content: space-between; }
-  .brief { font-size: 10px; line-height: 1.18; color: #2b2519; text-align: left; }
+  .brief { font-size: 9.5px; line-height: 1.18; color: #2b2519; text-align: left; }
   .brief b { color: #1d1811; }
   .brief .n { color: #b23a2e; font-weight: bold; font-family: Arial, Helvetica, sans-serif; }
   .brief i { color: #4a4234; font-style: normal; font-family: Arial, Helvetica, sans-serif; font-size: 9px; }
 
   /* date check — the trust box: tinted, red-ruled, impossible to miss */
   .check {
-    border: 2.5px solid #b23a2e; background: #f6e7bd; margin-top: 3px; padding: 3px 12px 4px;
+    border: 2.5px solid #b23a2e; background: #f6e7bd; margin-top: 2px; padding: 3px 12px 4px;
     font-family: Arial, Helvetica, sans-serif;
   }
   .check .row { font-size: 11.5px; line-height: 1.35; color: #2b2519; }
@@ -142,7 +142,7 @@
 
   /* bottom wire */
   .wire {
-    background: #1d1811; color: #f5efdf; margin-top: 3px;
+    background: #1d1811; color: #f5efdf; margin-top: 2px;
     font-family: Arial, Helvetica, sans-serif;
     padding: 3px 13px 4px; display: flex; gap: 13px; align-items: stretch;
   }
@@ -224,15 +224,15 @@
   <section class="row4">
 
     <article class="cell">
-      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
-        <rect x="0" y="0" width="206" height="46" fill="#7a4a2e"/>
-        <rect x="0" y="30" width="206" height="16" fill="#33549e"/>
-        <rect x="14" y="20" width="70" height="10" fill="#f5efdf" stroke="#1d1811" stroke-width="1.2"/>
-        <rect x="26" y="13" width="14" height="7" fill="#f5efdf" stroke="#1d1811" stroke-width="1.2"/>
-        <path d="M84 22 q-8 -13 2 -20 q4 6 7 11 q7 -4 5 -13 q11 9 7 22 z" fill="#e0574a"/>
-        <g fill="#1d1811"><circle cx="130" cy="36" r="6"/><path d="M130 28 l1 -4 M130 44 l1 4 M122 36 l-4 1 M138 36 l4 1"/></g>
-        <path d="M160 8 l26 4 -26 4 4 -4 z" fill="#f5efdf"/>
-        <circle cx="188" cy="10" r="2" fill="#e0574a"/>
+      <svg class="pic" width="206" height="34" viewBox="0 0 206 34">
+        <rect x="0" y="0" width="206" height="34" fill="#7a4a2e"/>
+        <rect x="0" y="22" width="206" height="12" fill="#33549e"/>
+        <rect x="14" y="15" width="70" height="7" fill="#f5efdf" stroke="#1d1811" stroke-width="1.2"/>
+        <rect x="26" y="10" width="14" height="5" fill="#f5efdf" stroke="#1d1811" stroke-width="1.2"/>
+        <path d="M84 15 q-7 -10 1 -14 q3 5 6 8 q5 -3 4 -10 q9 7 6 15 z" fill="#e0574a"/>
+        <g fill="#1d1811"><circle cx="130" cy="27" r="5"/><path d="M130 22 l1 -3 M130 32 l1 2 M124 27 l-3 1 M136 27 l3 1"/></g>
+        <path d="M160 6 l26 4 -26 4 4 -4 z" fill="#f5efdf"/>
+        <circle cx="188" cy="8" r="2" fill="#e0574a"/>
       </svg>
       <div class="tag">Strait of Hormuz</div>
       <h2>TANKER MINED IN HORMUZ</h2>
@@ -240,12 +240,12 @@
     </article>
 
     <article class="cell">
-      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
-        <rect x="0" y="0" width="206" height="46" fill="#e9dfc6"/>
-        <g stroke="#1d1811" stroke-width="1.5"><line x1="14" y1="40" x2="196" y2="40"/><line x1="14" y1="40" x2="14" y2="6"/></g>
-        <g fill="#b23a2e"><rect x="34" y="26" width="16" height="14"/><rect x="58" y="22" width="16" height="18"/><rect x="82" y="18" width="16" height="22"/><rect x="106" y="12" width="16" height="28"/><rect x="130" y="6" width="16" height="34"/></g>
-        <line x1="14" y1="16" x2="196" y2="16" stroke="#33549e" stroke-width="2" stroke-dasharray="4 3"/>
-        <text x="196" y="12" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#33549e" text-anchor="end">2&deg;C LINE</text>
+      <svg class="pic" width="206" height="34" viewBox="0 0 206 34">
+        <rect x="0" y="0" width="206" height="34" fill="#e9dfc6"/>
+        <g stroke="#1d1811" stroke-width="1.5"><line x1="14" y1="31" x2="196" y2="31"/><line x1="14" y1="31" x2="14" y2="4"/></g>
+        <g fill="#b23a2e"><rect x="34" y="21" width="16" height="10"/><rect x="58" y="18" width="16" height="13"/><rect x="82" y="15" width="16" height="16"/><rect x="106" y="11" width="16" height="20"/><rect x="130" y="6" width="16" height="25"/></g>
+        <line x1="14" y1="12" x2="196" y2="12" stroke="#33549e" stroke-width="2" stroke-dasharray="4 3"/>
+        <text x="196" y="9" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#33549e" text-anchor="end">2&deg;C LINE</text>
       </svg>
       <div class="tag">Climate &middot; Copernicus</div>
       <h2>NOVEMBER FIRST PAST 2&deg;C</h2>
@@ -253,14 +253,14 @@
     </article>
 
     <article class="cell">
-      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
-        <rect x="0" y="0" width="206" height="46" fill="#2e3348"/>
-        <g fill="#f5efdf"><circle cx="14" cy="10" r="1.2"/><circle cx="60" cy="7" r="1"/><circle cx="196" cy="9" r="1.2"/></g>
-        <g stroke="#f5efdf" stroke-width="1.5"><line x1="0" y1="38" x2="206" y2="38"/></g>
-        <g><rect x="20" y="22" width="120" height="12" fill="#b23a2e"/><rect x="20" y="26" width="120" height="4" fill="#e8b64c"/>
-        <g fill="#1d1811"><rect x="26" y="16" width="10" height="6"/><rect x="46" y="16" width="10" height="6"/><rect x="66" y="16" width="10" height="6"/><rect x="86" y="16" width="10" height="6"/></g>
-        <circle cx="152" cy="28" r="5" fill="#1d1811"/><circle cx="166" cy="28" r="5" fill="#1d1811"/></g>
-        <text x="103" y="12" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#f5efdf" text-anchor="middle">TIANJIN &middot; ARMOURED TRAIN HOME</text>
+      <svg class="pic" width="206" height="34" viewBox="0 0 206 34">
+        <rect x="0" y="0" width="206" height="34" fill="#2e3348"/>
+        <g fill="#f5efdf"><circle cx="14" cy="8" r="1.2"/><circle cx="60" cy="5" r="1"/><circle cx="196" cy="7" r="1.2"/></g>
+        <g stroke="#f5efdf" stroke-width="1.5"><line x1="0" y1="29" x2="206" y2="29"/></g>
+        <g><rect x="20" y="17" width="120" height="9" fill="#b23a2e"/><rect x="20" y="20" width="120" height="3" fill="#e8b64c"/>
+        <g fill="#1d1811"><rect x="26" y="12" width="10" height="5"/><rect x="46" y="12" width="10" height="5"/><rect x="66" y="12" width="10" height="5"/><rect x="86" y="12" width="10" height="5"/></g>
+        <circle cx="152" cy="22" r="4" fill="#1d1811"/><circle cx="166" cy="22" r="4" fill="#1d1811"/></g>
+        <text x="103" y="9" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#f5efdf" text-anchor="middle">TIANJIN &middot; ARMOURED TRAIN HOME</text>
       </svg>
       <div class="tag">North Korea &middot; China</div>
       <h2>KIM ENDS BEIJING VISIT</h2>
@@ -268,14 +268,14 @@
     </article>
 
     <article class="cell">
-      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
-        <rect x="0" y="0" width="206" height="46" fill="#33549e"/>
-        <path d="M0 34 q12 -3 24 0 q12 3 24 0 q12 -3 24 0 q12 3 24 0 q12 -3 24 0 q12 3 24 0 q12 -3 24 0 q12 3 24 0" stroke="#7fa3c8" stroke-width="1.5" fill="none"/>
-        <path d="M20 30 l60 -8 30 12 -20 6 -50 2 -20 -12z" fill="#c9a86a"/>
-        <g fill="#1d1811"><circle cx="60" cy="18" r="2"/><circle cx="90" cy="14" r="2"/><circle cx="120" cy="20" r="2"/></g>
-        <text x="155" y="14" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#f5efdf" text-anchor="middle">224 FEARED DEAD</text>
-        <text x="155" y="26" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#f5efdf" text-anchor="middle">395 ABOARD</text>
-        <text x="155" y="38" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#f5efdf" text-anchor="middle">171 SAVED</text>
+      <svg class="pic" width="206" height="34" viewBox="0 0 206 34">
+        <rect x="0" y="0" width="206" height="34" fill="#33549e"/>
+        <path d="M0 26 q12 -2 24 0 q12 2 24 0 q12 -2 24 0 q12 2 24 0 q12 -2 24 0 q12 2 24 0 q12 -2 24 0 q12 2 24 0" stroke="#7fa3c8" stroke-width="1.5" fill="none"/>
+        <path d="M20 22 l60 -6 30 9 -20 5 -50 1 -20 -9z" fill="#c9a86a"/>
+        <g fill="#1d1811"><circle cx="60" cy="13" r="2"/><circle cx="90" cy="10" r="2"/><circle cx="120" cy="15" r="2"/></g>
+        <text x="155" y="11" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#f5efdf" text-anchor="middle">224 FEARED DEAD</text>
+        <text x="155" y="20" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#f5efdf" text-anchor="middle">395 ABOARD</text>
+        <text x="155" y="29" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#f5efdf" text-anchor="middle">171 SAVED</text>
       </svg>
       <div class="tag">Mauritania &middot; Migration</div>
       <h2>224 DEAD OFF MAURITANIA</h2>
@@ -288,11 +288,12 @@
   <section class="row4">
 
     <article class="cell">
-      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
-        <rect x="0" y="0" width="206" height="46" fill="#e9dfc6"/>
-        <path d="M0 46 L40 14 L80 30 L120 8 L160 26 L206 12 L206 46 z" fill="#8a7a5c"/>
-        <path d="M120 8 L128 2 L136 8 z" fill="#f5efdf"/>
-        <text x="103" y="42" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1d1811" text-anchor="middle">AUGUST GLACIER FLOODS &middot; NEPAL</text>
+      <svg class="pic" width="206" height="34" viewBox="0 0 206 34">
+        <rect x="0" y="0" width="206" height="34" fill="#e9dfc6"/>
+        <path d="M0 34 L40 10 L80 22 L120 6 L160 20 L206 9 L206 34 z" fill="#8a7a5c"/>
+        <path d="M120 6 L127 1 L134 6 z" fill="#f5efdf"/>
+        <rect x="16" y="25" width="174" height="8" fill="#f5efdf" opacity="0.92"/>
+        <text x="103" y="31.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#1d1811" text-anchor="middle">AUGUST GLACIER FLOODS &middot; NEPAL</text>
       </svg>
       <div class="tag">Nepal &middot; Disaster</div>
       <h2>3,915 DECLARED DEAD</h2>
@@ -300,13 +301,14 @@
     </article>
 
     <article class="cell">
-      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
-        <rect x="0" y="0" width="206" height="46" fill="#e9dfc6"/>
-        <circle cx="46" cy="23" r="15" fill="#e8b64c" stroke="#b23a2e" stroke-width="2"/>
-        <text x="46" y="29" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#1d1811" text-anchor="middle">N</text>
-        <g stroke="#1d1811" stroke-width="2.5" fill="none"><path d="M120 10 v22 M120 10 h34 M154 10 v22 M120 23 h34 M123 32 l-4 10 M151 32 l4 10"/></g>
-        <text x="188" y="18" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#b23a2e" text-anchor="middle">CHAIR</text>
-        <text x="188" y="30" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#1d1811" text-anchor="middle">REMOVED</text>
+      <svg class="pic" width="206" height="34" viewBox="0 0 206 34">
+        <rect x="0" y="0" width="206" height="34" fill="#e9dfc6"/>
+        <circle cx="40" cy="17" r="13" fill="#e8b64c" stroke="#b23a2e" stroke-width="2"/>
+        <text x="40" y="22" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#1d1811" text-anchor="middle">N</text>
+        <g stroke="#1d1811" stroke-width="2.5" fill="none"><path d="M96 5 V31 M96 21 H126 M126 21 V31 M96 27 H126"/></g>
+        <line x1="88" y1="3" x2="134" y2="33" stroke="#b23a2e" stroke-width="3"/>
+        <text x="164" y="14" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#b23a2e" text-anchor="middle">CHAIR</text>
+        <text x="164" y="27" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1d1811" text-anchor="middle">REMOVED</text>
       </svg>
       <div class="tag">Norway &middot; Nobel Peace Prize</div>
       <h2>NOBEL PEACE CHAIR OUSTED</h2>
@@ -314,14 +316,15 @@
     </article>
 
     <article class="cell">
-      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
-        <rect x="0" y="0" width="206" height="46" fill="#e9dfc6"/>
-        <g fill="#1d1811"><rect x="16" y="28" width="70" height="18"/><rect x="24" y="33" width="6" height="13"/><rect x="38" y="33" width="6" height="13"/><rect x="52" y="33" width="6" height="13"/><rect x="66" y="33" width="6" height="13"/></g>
-        <path d="M16 28 q35 -20 70 0 z" fill="#33549e"/>
-        <rect x="110" y="8" width="44" height="32" fill="#f5efdf" stroke="#1d1811" stroke-width="1.2"/>
-        <path d="M116 16 h32 M116 22 h32 M116 28 h22" stroke="#1d1811" stroke-width="1.8"/>
-        <text x="180" y="20" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1d1811" text-anchor="middle">MORE</text>
-        <text x="180" y="32" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#b23a2e" text-anchor="middle">FILES</text>
+      <svg class="pic" width="206" height="34" viewBox="0 0 206 34">
+        <rect x="0" y="0" width="206" height="34" fill="#e9dfc6"/>
+        <rect x="16" y="21" width="70" height="13" fill="#1d1811"/>
+        <path d="M16 21 q35 -15 70 0 z" fill="#33549e"/>
+        <g fill="#f5efdf"><rect x="24" y="24" width="6" height="10"/><rect x="38" y="24" width="6" height="10"/><rect x="52" y="24" width="6" height="10"/><rect x="66" y="24" width="6" height="10"/></g>
+        <rect x="110" y="6" width="44" height="26" fill="#f5efdf" stroke="#1d1811" stroke-width="1.2"/>
+        <path d="M116 12 h32 M116 18 h32 M116 24 h22" stroke="#1d1811" stroke-width="1.8"/>
+        <text x="180" y="15" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1d1811" text-anchor="middle">MORE</text>
+        <text x="180" y="27" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#b23a2e" text-anchor="middle">FILES</text>
       </svg>
       <div class="tag">Washington &middot; Congress</div>
       <h2>SENATE: EPSTEIN FILES OUT</h2>
@@ -329,15 +332,16 @@
     </article>
 
     <article class="cell">
-      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
-        <rect x="0" y="0" width="206" height="46" fill="#232a3d"/>
-        <g fill="#f5efdf"><circle cx="14" cy="10" r="1.2"/><circle cx="60" cy="7" r="1"/><circle cx="196" cy="9" r="1.2"/></g>
-        <rect x="16" y="12" width="22" height="34" fill="#f5efdf"/>
-        <g fill="#232a3d"><rect x="21" y="17" width="4" height="4"/><rect x="29" y="17" width="4" height="4"/><rect x="21" y="26" width="4" height="4"/><rect x="29" y="26" width="4" height="4"/></g>
-        <path d="M22 12 q-4 -8 2 -10 q2 5 4 7 q5 -3 3 -7 q6 5 4 10 z" fill="#e0574a"/>
-        <g stroke="#e8b64c" stroke-width="1.8"><line x1="60" y1="6" x2="66" y2="18"/><line x1="80" y1="2" x2="76" y2="14"/></g>
-        <g fill="#c9a86a"><path d="M110 40 l14 -10 14 10 z"/><path d="M146 40 l14 -10 14 10 z"/><path d="M182 40 l14 -10 14 10 z"/></g>
-        <text x="130" y="12" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#f5efdf" text-anchor="middle">4 SYRIAN OFFICERS KILLED</text>
+      <svg class="pic" width="206" height="34" viewBox="0 0 206 34">
+        <rect x="0" y="0" width="206" height="34" fill="#232a3d"/>
+        <g fill="#f5efdf"><circle cx="14" cy="8" r="1.2"/><circle cx="60" cy="5" r="1"/><circle cx="196" cy="7" r="1.2"/></g>
+        <text x="103" y="10" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#f5efdf" text-anchor="middle">4 SYRIAN OFFICERS KILLED</text>
+        <path d="M22 26 L150 26 L140 33 L32 33 Z" fill="#f5efdf"/>
+        <rect x="62" y="18" width="38" height="8" fill="#f5efdf"/>
+        <g fill="#232a3d"><rect x="68" y="20" width="6" height="4"/><rect x="80" y="20" width="6" height="4"/><rect x="92" y="20" width="6" height="4"/></g>
+        <rect x="80" y="11" width="3" height="7" fill="#f5efdf"/>
+        <path d="M178 26 q-7 -9 1 -14 q3 5 6 8 q5 -3 4 -10 q9 7 6 15 z" fill="#e0574a"/>
+        <path d="M178 26 q-4 -6 1 -9 q2 3 4 5 q3 -2 2 -6 q5 4 3 9 z" fill="#e8b64c"/>
       </svg>
       <div class="tag">Saudi Arabia &middot; Gaza</div>
       <h2>SYRIA NAVY CHIEF KILLED</h2>
@@ -350,13 +354,13 @@
   <section class="row4">
 
     <article class="cell">
-      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
-        <rect x="0" y="0" width="206" height="46" fill="#1d2a3a"/>
-        <circle cx="42" cy="23" r="16" fill="#e8b64c" stroke="#f5efdf" stroke-width="1.5"/>
-        <text x="42" y="30" font-family="Georgia, serif" font-size="19" font-weight="bold" fill="#1d1811" text-anchor="middle">B</text>
-        <text x="70" y="20" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#f5efdf">WARREN BUFFETT</text>
-        <text x="70" y="35" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#e8b64c">DIES AT 96</text>
-        <text x="188" y="42" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#7fa3c8" text-anchor="end">OMAHA</text>
+      <svg class="pic" width="206" height="34" viewBox="0 0 206 34">
+        <rect x="0" y="0" width="206" height="34" fill="#1d2a3a"/>
+        <circle cx="42" cy="17" r="13" fill="#e8b64c" stroke="#f5efdf" stroke-width="1.5"/>
+        <text x="42" y="22" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#1d1811" text-anchor="middle">B</text>
+        <text x="70" y="15" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#f5efdf">WARREN BUFFETT</text>
+        <text x="70" y="28" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#e8b64c">DIES AT 96</text>
+        <text x="196" y="31" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#7fa3c8" text-anchor="end">OMAHA</text>
       </svg>
       <div class="tag">Omaha &middot; Business</div>
       <h2>BUFFETT DIES AT 96</h2>
@@ -364,13 +368,13 @@
     </article>
 
     <article class="cell">
-      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
-        <rect x="0" y="0" width="206" height="15" fill="#1f7a3a"/>
-        <rect x="0" y="15" width="206" height="16" fill="#e8b64c"/>
-        <rect x="0" y="31" width="206" height="15" fill="#b23a2e"/>
-        <rect x="86" y="10" width="34" height="26" fill="#f5efdf" stroke="#1d1811" stroke-width="1.5"/>
-        <rect x="96" y="6" width="14" height="5" fill="#f5efdf" stroke="#1d1811" stroke-width="1"/>
-        <text x="103" y="44" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#1d1811" text-anchor="middle">BALLOT BOX</text>
+      <svg class="pic" width="206" height="34" viewBox="0 0 206 34">
+        <rect x="0" y="0" width="206" height="11" fill="#1f7a3a"/>
+        <rect x="0" y="11" width="206" height="12" fill="#e8b64c"/>
+        <rect x="0" y="23" width="206" height="11" fill="#b23a2e"/>
+        <rect x="86" y="7" width="34" height="20" fill="#f5efdf" stroke="#1d1811" stroke-width="1.5"/>
+        <rect x="96" y="3" width="14" height="5" fill="#f5efdf" stroke="#1d1811" stroke-width="1"/>
+        <text x="103" y="32" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#f5efdf" text-anchor="middle">BALLOT BOX</text>
       </svg>
       <div class="tag">Ethiopia &middot; Politics</div>
       <h2>PRESIDENTIAL ETHIOPIA</h2>
@@ -378,17 +382,18 @@
     </article>
 
     <article class="cell">
-      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
-        <rect x="0" y="0" width="206" height="46" fill="#2e3348"/>
-        <g fill="#f5efdf"><circle cx="14" cy="10" r="1.2"/><circle cx="196" cy="9" r="1.2"/></g>
+      <svg class="pic" width="206" height="34" viewBox="0 0 206 34">
+        <rect x="0" y="0" width="206" height="34" fill="#2e3348"/>
+        <g fill="#f5efdf"><circle cx="14" cy="8" r="1.2"/><circle cx="196" cy="7" r="1.2"/></g>
         <!-- courthouse columns -->
-        <g fill="#f5efdf"><rect x="20" y="14" width="8" height="24"/><rect x="40" y="14" width="8" height="24"/><rect x="60" y="14" width="8" height="24"/></g>
-        <rect x="14" y="10" width="62" height="5" fill="#e8b64c"/>
-        <rect x="14" y="38" width="62" height="4" fill="#e8b64c"/>
-        <!-- gavel -->
-        <g transform="rotate(35 150 22)"><rect x="138" y="14" width="26" height="10" fill="#c9a86a" stroke="#1d1811" stroke-width="1"/><rect x="148" y="24" width="5" height="16" fill="#c9a86a"/></g>
-        <text x="150" y="12" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#f5efdf" text-anchor="middle">5 YEARS</text>
-        <text x="150" y="42" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#e8b64c" text-anchor="middle">UPHELD</text>
+        <g fill="#f5efdf"><rect x="20" y="12" width="8" height="16"/><rect x="40" y="12" width="8" height="16"/><rect x="60" y="12" width="8" height="16"/></g>
+        <rect x="14" y="8" width="62" height="4" fill="#e8b64c"/>
+        <rect x="14" y="28" width="62" height="3" fill="#e8b64c"/>
+        <!-- gavel, unrotated so it cannot clip the labels -->
+        <rect x="120" y="12" width="28" height="9" fill="#c9a86a" stroke="#1d1811" stroke-width="1"/>
+        <rect x="131" y="21" width="5" height="11" fill="#c9a86a"/>
+        <text x="134" y="9" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#f5efdf" text-anchor="middle">5 YEARS</text>
+        <text x="202" y="30" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#e8b64c" text-anchor="end">UPHELD</text>
       </svg>
       <div class="tag">Seoul &middot; Justice</div>
       <h2>5-YEAR TERM UPHELD</h2>
@@ -396,14 +401,14 @@
     </article>
 
     <article class="cell">
-      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
-        <rect x="0" y="0" width="206" height="46" fill="#e9dfc6"/>
-        <circle cx="48" cy="23" r="17" fill="#e07b2e"/>
-        <text x="48" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#f5efdf" text-anchor="middle">&#8383;</text>
-        <path d="M96 10 L118 26 L140 14 L162 34" stroke="#b23a2e" stroke-width="3" fill="none"/>
-        <path d="M152 34 l10 0 -10 10 z" fill="#b23a2e"/>
-        <text x="176" y="14" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#b23a2e" text-anchor="middle">&minus;9%</text>
-        <text x="176" y="28" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#1d1811" text-anchor="middle">GOLD UP</text>
+      <svg class="pic" width="206" height="34" viewBox="0 0 206 34">
+        <rect x="0" y="0" width="206" height="34" fill="#e9dfc6"/>
+        <circle cx="48" cy="17" r="13" fill="#e07b2e"/>
+        <text x="48" y="23" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#f5efdf" text-anchor="middle">&#8383;</text>
+        <path d="M96 8 L118 19 L140 11 L162 26" stroke="#b23a2e" stroke-width="3" fill="none"/>
+        <path d="M152 26 l10 0 -10 8 z" fill="#b23a2e"/>
+        <text x="176" y="11" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#b23a2e" text-anchor="middle">&minus;9%</text>
+        <text x="182" y="29" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#1d1811" text-anchor="middle">GOLD UP</text>
       </svg>
       <div class="tag">Markets &middot; Crypto</div>
       <h2>BITCOIN FALLS 9%</h2>
@@ -419,35 +424,41 @@
 
   <!-- map -->
   <section class="map">
-    <svg width="924" height="50" viewBox="0 0 924 54" preserveAspectRatio="none">
-      <rect x="0" y="0" width="924" height="54" fill="#efe8d3"/>
-      <!-- schematic continents -->
+    <svg width="924" height="60" viewBox="0 0 924 64" preserveAspectRatio="none">
+      <rect x="0" y="0" width="924" height="64" fill="#efe8d3"/>
+      <!-- faint graticule -->
+      <g stroke="#d8cba6" stroke-width="1"><line x1="0" y1="32" x2="924" y2="32"/><line x1="231" y1="0" x2="231" y2="64"/><line x1="462" y1="0" x2="462" y2="64"/><line x1="693" y1="0" x2="693" y2="64"/></g>
+      <!-- schematic continents, redrawn to read as landmasses at this size -->
       <g fill="#d3c7a4" stroke="#b3a888" stroke-width="0.8">
-        <path d="M8 8 L120 2 L210 6 L250 14 L268 22 L240 30 L210 28 L190 34 L150 36 L110 30 L60 26 L18 16 z"/>
-        <path d="M285 32 L320 30 L342 38 L336 48 L316 54 L296 48 L285 40 z"/>
-        <path d="M440 6 L480 2 L520 4 L542 10 L522 16 L480 16 L450 12 z"/>
-        <path d="M440 20 L480 16 L520 18 L546 26 L536 38 L510 48 L480 46 L460 36 L444 28 z"/>
-        <path d="M542 4 L620 2 L700 4 L780 8 L822 14 L800 22 L760 24 L720 20 L680 18 L640 16 L600 14 L560 12 L546 8 z"/>
-        <path d="M760 42 L800 38 L832 42 L820 50 L780 50 L760 46 z"/>
+        <path d="M10 10 L110 4 L200 6 L250 12 L268 20 L250 26 L210 26 L195 32 L165 34 L130 30 L80 28 L30 22 L10 16 z"/>
+        <path d="M195 32 L215 38 L205 44 L185 38 z"/>
+        <path d="M285 6 L315 4 L330 10 L315 16 L290 14 z"/>
+        <path d="M300 34 L330 32 L348 40 L340 52 L322 60 L305 54 L298 44 z"/>
+        <path d="M445 8 L490 4 L525 6 L548 12 L520 16 L480 16 L452 12 z"/>
+        <path d="M445 20 L485 18 L520 20 L548 28 L545 42 L525 56 L480 52 L460 40 L448 30 z"/>
+        <path d="M545 6 L620 2 L700 4 L790 8 L825 14 L805 22 L760 24 L715 20 L670 18 L625 16 L580 14 L548 12 z"/>
+        <path d="M640 22 L665 22 L660 34 L645 34 z"/>
+        <path d="M700 24 L730 24 L725 34 L705 32 z"/>
+        <path d="M760 44 L800 40 L830 44 L820 54 L782 54 L762 50 z"/>
       </g>
       <!-- numbered dots: 1 Kyiv 2 Hormuz 3 Oslo 4 Delhi 5 Kathmandu 6 Beijing 7 Nouadhibou 8 Kivu 9 Washington 10 Brasilia 11 Caracas 12 Mackay 13 Seoul 14 Addis Ababa 15 Omaha 16 Nairobi -->
       <g font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle">
-        <g><circle cx="540" cy="11" r="8" fill="#b23a2e"/><text x="540" y="14.5" fill="#f5efdf">1</text></g>
-        <g><circle cx="607" cy="21" r="8" fill="#b23a2e"/><text x="607" y="24.5" fill="#f5efdf">2</text></g>
-        <g><circle cx="489" cy="7" r="8" fill="#b23a2e"/><text x="489" y="10.5" fill="#f5efdf">3</text></g>
-        <g><circle cx="652" cy="25" r="8" fill="#b23a2e"/><text x="652" y="28.5" fill="#f5efdf">4</text></g>
-        <g><circle cx="690" cy="13" r="8" fill="#b23a2e"/><text x="690" y="16.5" fill="#f5efdf">5</text></g>
-        <g><circle cx="761" cy="15" r="8" fill="#b23a2e"/><text x="761" y="18.5" fill="#f5efdf">6</text></g>
-        <g><circle cx="418" cy="23" r="8" fill="#b23a2e"/><text x="418" y="26.5" fill="#f5efdf">7</text></g>
-        <g><circle cx="537" cy="33" r="8" fill="#b23a2e"/><text x="537" y="36.5" fill="#f5efdf">8</text></g>
-        <g><circle cx="264" cy="16" r="8" fill="#b23a2e"/><text x="264" y="19.5" fill="#f5efdf">9</text></g>
-        <g><circle cx="339" cy="39" r="8" fill="#b23a2e"/><text x="339" y="42.5" fill="#f5efdf">10</text></g>
-        <g><circle cx="290" cy="28" r="8" fill="#b23a2e"/><text x="290" y="31.5" fill="#f5efdf">11</text></g>
-        <g><circle cx="845" cy="41" r="8" fill="#b23a2e"/><text x="845" y="44.5" fill="#f5efdf">12</text></g>
-        <g><circle cx="795" cy="10" r="8" fill="#b23a2e"/><text x="795" y="13.5" fill="#f5efdf">13</text></g>
-        <g><circle cx="564" cy="24" r="8" fill="#b23a2e"/><text x="564" y="27.5" fill="#f5efdf">14</text></g>
+        <g><circle cx="540" cy="12" r="8" fill="#b23a2e"/><text x="540" y="15.5" fill="#f5efdf">1</text></g>
+        <g><circle cx="608" cy="20" r="8" fill="#b23a2e"/><text x="608" y="23.5" fill="#f5efdf">2</text></g>
+        <g><circle cx="488" cy="10" r="8" fill="#b23a2e"/><text x="488" y="13.5" fill="#f5efdf">3</text></g>
+        <g><circle cx="652" cy="26" r="8" fill="#b23a2e"/><text x="652" y="29.5" fill="#f5efdf">4</text></g>
+        <g><circle cx="688" cy="14" r="8" fill="#b23a2e"/><text x="688" y="17.5" fill="#f5efdf">5</text></g>
+        <g><circle cx="760" cy="14" r="8" fill="#b23a2e"/><text x="760" y="17.5" fill="#f5efdf">6</text></g>
+        <g><circle cx="455" cy="28" r="8" fill="#b23a2e"/><text x="455" y="31.5" fill="#f5efdf">7</text></g>
+        <g><circle cx="522" cy="30" r="8" fill="#b23a2e"/><text x="522" y="33.5" fill="#f5efdf">8</text></g>
+        <g><circle cx="262" cy="16" r="8" fill="#b23a2e"/><text x="262" y="19.5" fill="#f5efdf">9</text></g>
+        <g><circle cx="322" cy="42" r="8" fill="#b23a2e"/><text x="322" y="45.5" fill="#f5efdf">10</text></g>
+        <g><circle cx="292" cy="30" r="8" fill="#b23a2e"/><text x="292" y="33.5" fill="#f5efdf">11</text></g>
+        <g><circle cx="832" cy="46" r="8" fill="#b23a2e"/><text x="832" y="49.5" fill="#f5efdf">12</text></g>
+        <g><circle cx="795" cy="12" r="8" fill="#b23a2e"/><text x="795" y="15.5" fill="#f5efdf">13</text></g>
+        <g><circle cx="552" cy="26" r="8" fill="#b23a2e"/><text x="552" y="29.5" fill="#f5efdf">14</text></g>
         <g><circle cx="150" cy="18" r="8" fill="#b23a2e"/><text x="150" y="21.5" fill="#f5efdf">15</text></g>
-        <g><circle cx="598" cy="44" r="8" fill="#b23a2e"/><text x="598" y="47.5" fill="#f5efdf">16</text></g>
+        <g><circle cx="540" cy="48" r="8" fill="#b23a2e"/><text x="540" y="51.5" fill="#f5efdf">16</text></g>
       </g>
     </svg>
     <div class="cap"><b>WHERE IT HAPPENED &mdash; 16 REGIONS:</b> 1 Kyiv &middot; 2 Hormuz &middot; 3 Oslo &middot; 4 Delhi &middot; 5 Kathmandu &middot; 6 Beijing &middot; 7 Nouadhibou &middot; 8 Kivu<br>9 Washington &middot; 10 Bras&iacute;lia &middot; 11 Caracas &middot; 12 Mackay &middot; 13 Seoul &middot; 14 Addis &middot; 15 Omaha &middot; 16 Nairobi</div>

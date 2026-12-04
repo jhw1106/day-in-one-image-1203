@@ -6,9 +6,18 @@
 
 A make.fun [news-image-20261203](https://make.fun/bounty/news-image-20261203) entry: the whole
 of one day's world news — Thursday 3 December 2026 — summed up as a single broadsheet
-front page in one 1024×1024 image. **v4: same 41 stories, re-laid-out for
-legibility** — scene illustrations half as tall again (34px, so the figures
-and labels inside them read), every illustrated story trimmed to two lines
+front page in one 1024×1024 image. **v5: same 41 stories, every scene redrawn to
+actually fill its cell** — v4's illustrations were letterboxed (a 206×46 viewBox in a
+34px-tall box drew only 152px wide, ~28% of the cell wasted as blank paper), so all
+twelve scenes were re-laid-out in a 206×34 viewBox and now span the full cell width with
+proportionally larger figures and labels; the two weakest scenes were redrawn outright
+(the Nobel chair is now a recognisable chair crossed out in red, the Syria scene a
+warship under a strike burst with its "4 Syrian officers killed" label clear of the
+edge, both facts re-verified 4 Dec); the map is taller (60px) with recognisable
+continents, a faint graticule and re-spread dots (Oslo's dot no longer clipped at the
+top edge); briefs set a half-point smaller to pay for the taller map. **v4: same 41
+stories, re-laid-out for legibility** — scene illustrations half as tall again (34px, so the figures
+and labels inside them are actually readable), every illustrated story trimmed to two lines
 with a bare outlet source, a taller lead illustration with its caption clear
 of the flame, a larger numbers strip and day timeline, bigger map dots with
 the Delhi/Kathmandu and Addis/Nairobi collisions fixed and a two-line region
@@ -74,7 +83,7 @@ Pentagon's confirmation).
 `design.html` is the broadsheet front page — HTML plus inline SVG illustration, rendered
 with headless Chromium (Playwright) to `entry.png`, exactly 1024×1024 and under 1 MiB. The
 render stamps a PNG tEXt chunk (`Stories: 41`) into the image so the program can tell the
-dense v4 picture from the sparser v2 render. `main.ts` (Node 22, standard library only)
+dense v5 picture from the sparser v2 render. `main.ts` (Node 22, standard library only)
 verifies the picture — PNG signature, IHDR dimensions and checksum, every chunk's CRC, the
 "Stories: 41" stamp, a floor on compressed image data, a valid IEND tail — and copies it
 byte-for-byte to the output directory, printing its SHA-256 so two runs can be confirmed
