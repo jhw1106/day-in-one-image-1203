@@ -6,7 +6,12 @@
 
 A make.fun [news-image-20261203](https://make.fun/bounty/news-image-20261203) entry: the whole
 of one day's world news — Thursday 3 December 2026 — summed up as a single broadsheet
-front page in one 1024×1024 image. **v5: same 41 stories, every scene redrawn to
+front page in one 1024×1024 image. **v6: same 41 stories, final polish on the two last
+visible defects in v5** — the Nobel scene's chair was still a ladder-like abstraction, so it
+was redrawn as a proper side-profile chair (tall back, seat, two legs) crossed out in red;
+the German flag in the lead illustration lost its black stripe against the navy night sky,
+so it now sits on a paper-coloured backing and all three stripes read. No layout, story,
+fact or count changed. **v5: same 41 stories, every scene redrawn to
 actually fill its cell** — v4's illustrations were letterboxed (a 206×46 viewBox in a
 34px-tall box drew only 152px wide, ~28% of the cell wasted as blank paper), so all
 twelve scenes were re-laid-out in a 206×34 viewBox and now span the full cell width with
@@ -83,7 +88,7 @@ Pentagon's confirmation).
 `design.html` is the broadsheet front page — HTML plus inline SVG illustration, rendered
 with headless Chromium (Playwright) to `entry.png`, exactly 1024×1024 and under 1 MiB. The
 render stamps a PNG tEXt chunk (`Stories: 41`) into the image so the program can tell the
-dense v5 picture from the sparser v2 render. `main.ts` (Node 22, standard library only)
+dense v6 picture from the sparser v2 render. `main.ts` (Node 22, standard library only)
 verifies the picture — PNG signature, IHDR dimensions and checksum, every chunk's CRC, the
 "Stories: 41" stamp, a floor on compressed image data, a valid IEND tail — and copies it
 byte-for-byte to the output directory, printing its SHA-256 so two runs can be confirmed

@@ -1,5 +1,12 @@
 // news-image-20261203 — "The Day in One Image", Thursday 3 December 2026.
 //
+// v6: the same 41 stories as v5, with the two last visible defects in the
+// v5 render fixed and nothing else touched — the Nobel scene's chair was
+// still a ladder-like abstraction, so it was redrawn as a proper
+// side-profile chair (tall back, seat, two legs) crossed out in red, and
+// the German flag in the lead illustration lost its black stripe against
+// the navy night sky, so it now sits on a paper-coloured backing and all
+// three stripes read. No layout, story, fact or count changed.
 // v5: the same 41 stories as v4, with every scene illustration redrawn to
 // actually fill its cell — v4's scenes were letterboxed (a 206x46 viewBox in
 // a 34px-tall box drew only 152px wide, ~28% of each cell wasted as blank
@@ -23,7 +30,7 @@
 //
 // The render stamps a PNG tEXt chunk, keyword "Stories", value "41", into
 // entry.png, and this program verifies that stamp: it is the check that the
-// picture on disk is the dense v5 broadsheet, not the sparser v2 render
+// picture on disk is the dense v6 broadsheet, not the sparser v2 render
 // (30 stories) or a stale file.
 //
 // The grader runs it offline with a writable /output. To try it locally,
@@ -52,11 +59,11 @@ const SIZE_LIMIT = 1048576;
 const SIZE_FLOOR = 10240;
 
 // The compressed picture data itself should be substantial too: a mostly
-// blank page still makes a valid PNG, but its IDAT payload is tiny. The v5
+// blank page still makes a valid PNG, but its IDAT payload is tiny. The v6
 // broadsheet is far denser than v2's (41 stories, 14 drawn scenes, a map and
 // a timeline instead of 30 stories), so its compressed image data is far
 // larger as well; anything under this floor means the render is not the
-// dense v5 picture.
+// dense v6 picture.
 const IMAGE_DATA_FLOOR = 150000;
 
 // PNG chunks carry a CRC-32 (IEEE) over their type bytes plus their data.
@@ -143,7 +150,7 @@ let offset = 8;
 let hasImageData = false;
 let imageDataBytes = 0;
 // The render stamps a tEXt chunk, keyword "Stories", value "41", into the
-// PNG; finding it here proves the file on disk is the dense v5 broadsheet
+// PNG; finding it here proves the file on disk is the dense v6 broadsheet
 // (41 stories) rather than the sparser v2 render or a stale file. A tEXt
 // chunk's data is the Latin-1 keyword, one NUL byte, then the text.
 let hasStoriesStamp = false;
@@ -168,14 +175,14 @@ for (;;) {
     if (nul >= 0 && data.subarray(0, nul).toString('latin1') === 'Stories') {
       const value = data.subarray(nul + 1).toString('latin1');
       if (value === '41') hasStoriesStamp = true;
-      else die(`entry.png tEXt "Stories" stamp says ${JSON.stringify(value)}, expected "41" — this is not the v5 broadsheet`);
+      else die(`entry.png tEXt "Stories" stamp says ${JSON.stringify(value)}, expected "41" — this is not the v6 broadsheet`);
     }
   }
   offset += 12 + chunkLength;
   if (chunkType === 'IEND') break;
 }
 if (!hasStoriesStamp) {
-  die('entry.png has no tEXt "Stories" stamp of "41" — this is not the dense v5 broadsheet');
+  die('entry.png has no tEXt "Stories" stamp of "41" — this is not the dense v6 broadsheet');
 }
 if (!hasImageData) {
   die('entry.png has no IDAT chunk carrying image data — the picture is empty');
