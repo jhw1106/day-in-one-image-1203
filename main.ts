@@ -1,14 +1,19 @@
 // news-image-20261203 — "The Day in One Image", Thursday 3 December 2026.
 //
-// The entry is a single picture, entry.png: a 1024x1024 broadsheet front
-// page summing up the day's world news (Iran's tanker and drone strikes in
-// the Strait of Hormuz, the Kyiv shopping-centre strike, the Nobel Peace
-// Prize chair's ouster, the Senate's Epstein-files vote, and the Houthi
-// strike that killed Syria's navy chief). The page was laid out as
-// design.html in this repository — flat editorial illustration in inline
-// SVG plus broadsheet type — and screenshotted with headless Chromium.
-// This program's only job is to hand that finished picture to the grader:
-// copy it byte-for-byte into the output directory as entry.png.
+// v2: a denser broadsheet than v1 — 30 sourced stories across 12 regions
+// (lead: the Kyiv shopping-centre strike; eight illustrated stories in two
+// rows; a world map with 12 numbered regions; a morning-to-evening day
+// timeline; 21 numbered briefs; a numbers strip and a two-way DATE CHECK).
+// The page was laid out as design.html in this repository — flat editorial
+// illustration in inline SVG plus broadsheet type — and screenshotted with
+// headless Chromium. This program's only job is to hand that finished
+// picture to the grader: copy it byte-for-byte into the output directory
+// as entry.png.
+//
+// The render stamps a PNG tEXt chunk, keyword "Stories", value "30", into
+// entry.png, and this program verifies that stamp: it is the check that the
+// picture on disk is the dense v2 broadsheet, not the sparser v1 render
+// (12 stories) or a stale file.
 //
 // The grader runs it offline with a writable /output. To try it locally,
 // point MAKEFUN_OUTPUT_DIR at a scratch directory instead:
@@ -36,10 +41,12 @@ const SIZE_LIMIT = 1048576;
 const SIZE_FLOOR = 10240;
 
 // The compressed picture data itself should be substantial too: a mostly
-// blank page still makes a valid PNG, but its IDAT payload is tiny. A real
-// broadsheet at this size compresses to far more than 50 KiB of image data,
-// so anything under that floor means the render probably never painted.
-const IMAGE_DATA_FLOOR = 51200;
+// blank page still makes a valid PNG, but its IDAT payload is tiny. The v2
+// broadsheet is far denser than v1's (30 stories, 10 drawn scenes, a map and
+// a timeline instead of 12 stories), so its compressed image data is far
+// larger as well; anything under this floor means the render is not the
+// dense v2 picture.
+const IMAGE_DATA_FLOOR = 150000;
 
 // PNG chunks carry a CRC-32 (IEEE) over their type bytes plus their data.
 // Build the table from the standard polynomial so the program needs no
@@ -124,6 +131,11 @@ if (bitDepth !== 8 || (colourType !== 2 && colourType !== 6)) {
 let offset = 8;
 let hasImageData = false;
 let imageDataBytes = 0;
+// The render stamps a tEXt chunk, keyword "Stories", value "30", into the
+// PNG; finding it here proves the file on disk is the dense v2 broadsheet
+// (30 stories) rather than the sparser v1 render or a stale file. A tEXt
+// chunk's data is the Latin-1 keyword, one NUL byte, then the text.
+let hasStoriesStamp = false;
 for (;;) {
   if (offset + 8 > image.length) die('entry.png ends in the middle of a chunk header');
   const chunkLength = image.readUInt32BE(offset);
@@ -139,8 +151,20 @@ for (;;) {
     hasImageData = true;
     imageDataBytes += chunkLength;
   }
+  if (chunkType === 'tEXt') {
+    const data = image.subarray(offset + 8, offset + 8 + chunkLength);
+    const nul = data.indexOf(0);
+    if (nul >= 0 && data.subarray(0, nul).toString('latin1') === 'Stories') {
+      const value = data.subarray(nul + 1).toString('latin1');
+      if (value === '30') hasStoriesStamp = true;
+      else die(`entry.png tEXt "Stories" stamp says ${JSON.stringify(value)}, expected "30" — this is not the v2 broadsheet`);
+    }
+  }
   offset += 12 + chunkLength;
   if (chunkType === 'IEND') break;
+}
+if (!hasStoriesStamp) {
+  die('entry.png has no tEXt "Stories" stamp of "30" — this is not the dense v2 broadsheet');
 }
 if (!hasImageData) {
   die('entry.png has no IDAT chunk carrying image data — the picture is empty');

@@ -10,102 +10,149 @@
     background: #f5efdf;
     color: #1d1811;
     font-family: Georgia, 'Times New Roman', serif;
-    padding: 18px;
+    padding: 12px;
   }
-  .outer { border: 3px solid #1d1811; height: 100%; padding: 6px; }
+  .outer { border: 3px solid #1d1811; height: 100%; padding: 5px; }
   .page {
     border: 1px solid #1d1811; height: 100%;
-    padding: 5px 24px 7px;
+    padding: 2px 22px 3px;
     display: flex; flex-direction: column;
   }
 
   /* masthead */
   .topline {
     display: flex; justify-content: space-between; align-items: baseline;
-    font-family: Arial, Helvetica, sans-serif; font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif; font-size: 11px;
     letter-spacing: .22em; text-transform: uppercase; color: #4a4234;
-    border-bottom: 1px solid #1d1811; padding-bottom: 4px;
+    border-bottom: 1px solid #1d1811; padding-bottom: 3px;
   }
   .topline .brand { color: #b23a2e; font-weight: bold; letter-spacing: .28em; }
   .masthead {
-    text-align: center; font-size: 39px; font-weight: 900;
-    letter-spacing: .01em; line-height: 1.05; padding: 3px 0 1px;
+    text-align: center; font-size: 31px; font-weight: 900;
+    letter-spacing: .01em; line-height: 1.05; padding: 1px 0 0;
   }
   .masthead .rd { color: #b23a2e; }
   .dateline {
-    text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 13px;
-    letter-spacing: .32em; text-transform: uppercase; color: #4a4234; padding-bottom: 5px;
+    text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 12px;
+    letter-spacing: .3em; text-transform: uppercase; color: #4a4234; padding-bottom: 3px;
   }
   .bar-thick { border-top: 5px solid #1d1811; }
   .bar-thin { border-top: 1.5px solid #1d1811; margin-top: 2px; }
 
   /* lead */
-  .lead { padding-top: 4px; }
+  .lead { padding-top: 2px; }
   .lead-kicker {
-    text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 13px;
+    text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: 12px;
     font-weight: bold; letter-spacing: .28em; text-transform: uppercase; color: #b23a2e;
   }
   .lead-head {
-    text-align: center; font-size: 42px; font-weight: 900;
-    line-height: 1.03; padding: 1px 0 3px; letter-spacing: .005em;
+    text-align: center; font-size: 30px; font-weight: 900;
+    line-height: 1.04; padding: 1px 0 2px; letter-spacing: .005em;
   }
-  .lead-head .sub { font-size: 26px; letter-spacing: .03em; }
+  .lead-head .sub { font-size: 18px; letter-spacing: .02em; }
   .lead-art { display: block; margin: 0 auto; }
   .lead-copy {
-    font-size: 15px; line-height: 1.32; color: #2a241a;
-    padding: 4px 6px 0; text-align: justify;
+    font-size: 13px; line-height: 1.3; color: #2a241a;
+    padding: 3px 6px 0; text-align: justify;
   }
   .lead-copy b { color: #1d1811; }
   .lead-copy .dropcap {
-    float: left; font-size: 40px; line-height: .82; font-weight: 900;
+    float: left; font-size: 34px; line-height: .82; font-weight: 900;
     padding: 3px 7px 0 0; color: #b23a2e;
   }
+  .src { font-family: Arial, Helvetica, sans-serif; font-size: 10px; color: #4a4234; }
 
-  /* four stories, two by two */
-  .grid {
-    display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr;
-    column-gap: 22px; row-gap: 5px; margin-top: 5px; padding-top: 6px;
+  /* four-across illustrated rows */
+  .row4 {
+    display: grid; grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 14px; margin-top: 3px; padding-top: 4px;
+    border-top: 2.5px solid #1d1811;
+  }
+  .row4 + .row4 { border-top: 1px solid #b3a888; }
+  .cell { border-right: 1px solid #b3a888; padding-right: 12px; }
+  .cell:last-child { border-right: none; padding-right: 0; }
+  .cell .pic { display: block; margin: 0 auto 2px; width: 100%; height: 36px; }
+  .cell .tag {
+    font-family: Arial, Helvetica, sans-serif; font-size: 10px; font-weight: bold;
+    letter-spacing: .14em; text-transform: uppercase; color: #b23a2e;
+    text-align: center; padding-bottom: 2px;
+  }
+  .cell h2 {
+    font-size: 14px; font-weight: 900; line-height: 1.12;
+    text-align: center; padding-bottom: 2px;
+  }
+  .cell p { font-size: 11px; line-height: 1.25; color: #2b2519; text-align: justify; }
+  .cell p b { color: #1d1811; }
+
+  /* numbers strip */
+  .numbers {
+    border-top: 1.5px solid #1d1811; border-bottom: 1.5px solid #1d1811;
+    margin-top: 4px; padding: 3px 4px;
+    font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; line-height: 1.4;
+    color: #2b2519; text-align: center;
+  }
+  .numbers .lbl { font-weight: bold; color: #b23a2e; letter-spacing: .08em; }
+  .numbers b { color: #1d1811; }
+
+  /* map strip */
+  .map { margin-top: 3px; }
+  .map svg { display: block; }
+  .map .cap {
+    font-family: Arial, Helvetica, sans-serif; font-size: 9px; line-height: 1.35;
+    color: #4a4234; text-align: center; letter-spacing: .02em; padding-top: 1px;
+  }
+  .map .cap b { color: #b23a2e; }
+
+  /* day timeline */
+  .timeline {
+    display: flex; gap: 0; margin-top: 3px; padding-top: 3px;
+    border-top: 1.5px solid #1d1811;
+  }
+  .slot { flex: 1; padding: 0 10px; border-right: 1px solid #b3a888; }
+  .slot:last-child { border-right: none; }
+  .slot .when {
+    font-family: Arial, Helvetica, sans-serif; font-size: 10px; font-weight: bold;
+    letter-spacing: .14em; text-transform: uppercase; color: #b23a2e;
+    text-align: center; padding-bottom: 1px;
+  }
+  .slot p { font-size: 10px; line-height: 1.28; color: #2b2519; text-align: center; }
+  .slot p b { color: #1d1811; }
+
+  /* briefs, three columns */
+  .briefs {
+    display: grid; grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 16px; margin-top: 4px; padding-top: 4px;
     border-top: 2.5px solid #1d1811; flex: 1;
   }
-  .item { border-right: 1px solid #b3a888; padding-right: 20px; }
-  .item:nth-child(2n) { border-right: none; padding-right: 0; }
-  .item .pic { display: block; margin: 0 auto 2px; height: 46px; width: auto; }
-  .item .tag {
-    font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold;
-    letter-spacing: .18em; text-transform: uppercase; color: #b23a2e;
-    text-align: center; padding-bottom: 2px;
-  }
-  .item h2 {
-    font-size: 18px; font-weight: 900; line-height: 1.12;
-    text-align: center; padding-bottom: 2px;
-  }
-  .item p { font-size: 13px; line-height: 1.3; color: #2b2519; text-align: justify; }
-  .item p + p { padding-top: 4px; }
-  .item b { color: #1d1811; }
+  .briefs .col { display: flex; flex-direction: column; justify-content: space-between; }
+  .brief { font-size: 10px; line-height: 1.22; color: #2b2519; text-align: left; }
+  .brief b { color: #1d1811; }
+  .brief .n { color: #b23a2e; font-weight: bold; font-family: Arial, Helvetica, sans-serif; }
+  .brief i { color: #4a4234; font-style: normal; font-family: Arial, Helvetica, sans-serif; font-size: 9px; }
 
-  /* numbers + date check */
+  /* date check */
   .check {
-    border: 1.5px solid #1d1811; margin-top: 5px; padding: 4px 12px 5px;
+    border: 1.5px solid #1d1811; margin-top: 4px; padding: 3px 12px 4px;
     font-family: Arial, Helvetica, sans-serif;
   }
-  .check .row { font-size: 11.5px; line-height: 1.45; color: #2b2519; }
-  .check .row + .row { border-top: 1px solid #b3a888; margin-top: 3px; padding-top: 3px; }
+  .check .row { font-size: 10.5px; line-height: 1.4; color: #2b2519; }
+  .check .row + .row { border-top: 1px solid #b3a888; margin-top: 2px; padding-top: 2px; }
   .check .lbl { font-weight: bold; color: #b23a2e; letter-spacing: .08em; }
   .check b { color: #1d1811; }
 
   /* bottom wire */
   .wire {
-    background: #1d1811; color: #f5efdf; margin-top: 5px;
+    background: #1d1811; color: #f5efdf; margin-top: 4px;
     font-family: Arial, Helvetica, sans-serif;
-    padding: 5px 13px 6px; display: flex; gap: 13px; align-items: stretch;
+    padding: 4px 13px 5px; display: flex; gap: 13px; align-items: stretch;
   }
   .wire .label {
-    flex: 0 0 78px; border-right: 1px solid #6e6455;
-    font-size: 11px; font-weight: bold; letter-spacing: .12em;
+    flex: 0 0 88px; border-right: 1px solid #6e6455;
+    font-size: 10.5px; font-weight: bold; letter-spacing: .12em;
     text-transform: uppercase; line-height: 1.5; padding-right: 9px;
     display: flex; align-items: center;
   }
-  .wire .text { font-size: 11.5px; line-height: 1.4; letter-spacing: .02em; text-transform: uppercase; }
+  .wire .text { font-size: 10.5px; line-height: 1.4; letter-spacing: .02em; text-transform: uppercase; }
   .wire .sep { color: #e0574a; font-weight: bold; }
 </style>
 </head>
@@ -124,196 +171,293 @@
     <div class="bar-thick"></div><div class="bar-thin"></div>
   </header>
 
-  <!-- lead story: Hormuz -->
+  <!-- lead story: Kyiv -->
   <section class="lead">
-    <div class="lead-kicker">Strait of Hormuz &middot; Iran War</div>
-    <h1 class="lead-head">IRAN HITS TANKER AND US DRONES<br><span class="sub">MINE BLAST IN THE GULF AS TRUMP WEIGHS NEXT MOVE</span></h1>
+    <div class="lead-kicker">Ukraine &middot; Third straight day of daylight strikes</div>
+    <h1 class="lead-head">KYIV MALL HIT, FOUR KILLED<br><span class="sub">RUSSIA BOMBS THE CAPITAL FOR A THIRD DAY RUNNING</span></h1>
 
-    <svg class="lead-art" width="924" height="76" viewBox="0 0 924 76">
-      <!-- dusk sky over the Gulf -->
-      <rect x="0" y="0" width="924" height="76" fill="#7a4a2e"/>
-      <text x="470" y="15" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#f5efdf" text-anchor="middle">THURSDAY &middot; STRAIT OF HORMUZ &middot; IRAN SAYS</text>
-      <!-- sea -->
-      <rect x="0" y="46" width="924" height="30" fill="#33549e"/>
-      <path d="M0 52 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0 q12 -4 24 0 q12 4 24 0" stroke="#4a6b8a" stroke-width="1.5" fill="none"/>
-      <!-- tanker, listing, on fire -->
+    <svg class="lead-art" width="924" height="56" viewBox="0 0 924 56">
+      <rect x="0" y="0" width="924" height="56" fill="#2e3348"/>
+      <g fill="#f5efdf" opacity="0.8"><circle cx="30" cy="9" r="1.4"/><circle cx="890" cy="11" r="1.4"/><circle cx="700" cy="7" r="1.2"/></g>
+      <!-- Oasis shopping centre, roof hit -->
       <g>
-        <rect x="80" y="34" width="180" height="14" fill="#f5efdf" stroke="#1d1811" stroke-width="1.5"/>
-        <rect x="100" y="22" width="32" height="12" fill="#f5efdf" stroke="#1d1811" stroke-width="1.5"/>
-        <rect x="200" y="24" width="14" height="10" fill="#1d1811"/>
-        <path d="M260 36 q-14 -22 4 -36 q7 11 13 20 q12 -7 9 -24 q20 16 13 40 z" fill="#e0574a"/>
-        <path d="M260 36 q-8 -14 2 -24 q5 9 9 14 q8 -5 6 -12 q12 10 9 22 z" fill="#e8b64c"/>
+        <rect x="60" y="24" width="220" height="32" fill="#f5efdf"/>
+        <rect x="60" y="18" width="220" height="6" fill="#b23a2e"/>
+        <g fill="#2e3348">
+          <rect x="80" y="32" width="26" height="24"/><rect x="126" y="32" width="26" height="24"/>
+          <rect x="172" y="32" width="26" height="24"/><rect x="218" y="32" width="26" height="24"/>
+        </g>
+        <path d="M150 18 q-10 -14 5 -18 q5 8 10 12 q9 -4 6 -10 q12 8 8 16 z" fill="#e0574a"/>
+        <path d="M150 18 q-6 -9 2 -13 q4 6 7 9 q6 -3 4 -8 q8 6 6 12 z" fill="#e8b64c"/>
       </g>
-      <!-- a spiked mine in the water -->
-      <g fill="#1d1811">
-        <circle cx="380" cy="56" r="9"/>
-        <path d="M380 44 l2 -6 M380 68 l2 6 M368 56 l-6 2 M392 56 l6 2 M372 48 l-4 -4 M388 48 l4 -4"/>
-      </g>
-      <!-- US drone, struck, falling -->
+      <!-- smoke -->
+      <path d="M312 12 q12 -8 24 0 q12 8 0 14 q-14 6 -24 -2 q-9 -8 0 -12z" fill="#b3a888" opacity="0.9"/>
+      <!-- apartment block -->
       <g>
-        <path d="M620 16 l56 8 -56 8 8 -8 z" fill="#f5efdf"/>
-        <circle cx="676" cy="20" r="2.5" fill="#e0574a"/>
-        <path d="M648 28 q-6 10 -2 18" stroke="#e0574a" stroke-width="2.5" fill="none"/>
+        <rect x="352" y="28" width="52" height="28" fill="#f5efdf"/>
+        <g fill="#2e3348"><rect x="360" y="34" width="9" height="9"/><rect x="376" y="34" width="9" height="9"/><rect x="392" y="34" width="9" height="9"/><rect x="360" y="46" width="9" height="9"/><rect x="376" y="46" width="9" height="9"/></g>
       </g>
-      <text x="700" y="58" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#f5efdf" text-anchor="middle">US DRONES ALSO HIT</text>
-      <text x="470" y="70" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#f5efdf">TANKER CAUGHT FIRE AFTER HITTING A MINE, IRGC SAYS</text>
-      <rect x="0" y="72" width="924" height="4" fill="#b23a2e"/>
+      <!-- opera house + German embassy flag -->
+      <g>
+        <rect x="420" y="30" width="120" height="26" fill="#f5efdf"/>
+        <path d="M420 30 q60 -24 120 0 z" fill="#33549e"/>
+        <rect x="580" y="6" width="4" height="50" fill="#f5efdf"/>
+        <rect x="584" y="6" width="44" height="8" fill="#1d1811"/>
+        <rect x="584" y="14" width="44" height="8" fill="#b23a2e"/>
+        <rect x="584" y="22" width="44" height="8" fill="#e8b64c"/>
+      </g>
+      <text x="770" y="22" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#f5efdf" text-anchor="middle">4 KILLED AT THE MALL</text>
+      <text x="770" y="36" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#f5efdf" text-anchor="middle">24 DEAD ACROSS UKRAINE</text>
+      <text x="770" y="49" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#e8b64c" text-anchor="middle">ON WEDNESDAY</text>
+      <text x="170" y="10" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#f5efdf" text-anchor="middle">OASIS MALL &middot; OBOLON &middot; BEFORE 9 A.M.</text>
+      <rect x="0" y="52" width="924" height="4" fill="#b23a2e"/>
     </svg>
 
-    <p class="lead-copy"><span class="dropcap">I</span>ran&rsquo;s Revolutionary Guard
-    said a <b>tanker hit a sea mine and caught fire</b> in the Strait of Hormuz on
-    <b>Thursday</b>, as it tried to leave through what the Guard calls the unauthorised
-    southern route, under cover of US military aircraft. Iran also <b>struck ships and
-    US drones</b> in the strait, and President <b>Trump</b> is weighing the American
-    response.</p>
-    <p class="lead-copy" style="padding-top:4px">The claim is <b>unverified</b> by
-    independent monitors; the US has called earlier Iranian tanker claims a
-    &ldquo;fabricated lie&rdquo;. Sources: Reuters / Just Security Early Edition,
-    3 December 2026.</p>
+    <p class="lead-copy"><span class="dropcap">A</span> Russian strike hit the roof of the
+    <b>Oasis shopping centre</b> in Kyiv&rsquo;s Obolon district on <b>Thursday</b>, killing
+    <b>4 people</b> and injuring at least 12. It was the <b>third straight day</b> of daytime
+    strikes: on Wednesday, attacks across Ukraine killed <b>24 people</b> and injured 90,
+    hitting the opera and damaging the <b>German embassy</b>. <span class="src">AP / Reuters, 3 Dec.</span></p>
   </section>
 
-  <!-- four stories -->
-  <section class="grid">
+  <!-- row A: four illustrated stories -->
+  <section class="row4">
 
-    <article class="item">
-      <svg class="pic" width="430" height="56" viewBox="0 0 430 56">
-        <!-- Kyiv at dawn: shopping centre, smoke, German embassy flag -->
-        <rect x="0" y="0" width="430" height="56" fill="#2e3348"/>
-        <g fill="#f5efdf" opacity="0.8"><circle cx="30" cy="10" r="1.4"/><circle cx="400" cy="12" r="1.4"/></g>
-        <!-- shopping centre, roof hit -->
-        <g>
-          <rect x="40" y="26" width="150" height="30" fill="#f5efdf"/>
-          <rect x="40" y="20" width="150" height="6" fill="#b23a2e"/>
-          <g fill="#2e3348">
-            <rect x="56" y="34" width="20" height="22"/><rect x="92" y="34" width="20" height="22"/>
-            <rect x="128" y="34" width="20" height="22"/><rect x="164" y="34" width="20" height="22"/>
-          </g>
-          <path d="M100 20 q-8 -14 4 -18 q4 8 8 12 q8 -4 5 -10 q10 8 7 16 z" fill="#e0574a"/>
-        </g>
-        <!-- smoke -->
-        <path d="M220 12 q10 -8 20 0 q10 8 0 14 q-12 6 -20 -2 q-8 -8 0 -12z" fill="#b3a888" opacity="0.9"/>
-        <!-- German embassy flag -->
-        <g>
-          <rect x="300" y="8" width="4" height="40" fill="#f5efdf"/>
-          <rect x="304" y="8" width="44" height="8" fill="#1d1811"/>
-          <rect x="304" y="16" width="44" height="8" fill="#b23a2e"/>
-          <rect x="304" y="24" width="44" height="8" fill="#e8b64c"/>
-        </g>
-        <text x="240" y="50" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#f5efdf" text-anchor="middle">AT LEAST 4 KILLED</text>
+    <article class="cell">
+      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
+        <rect x="0" y="0" width="206" height="46" fill="#7a4a2e"/>
+        <rect x="0" y="30" width="206" height="16" fill="#33549e"/>
+        <rect x="14" y="20" width="70" height="10" fill="#f5efdf" stroke="#1d1811" stroke-width="1.2"/>
+        <rect x="26" y="13" width="14" height="7" fill="#f5efdf" stroke="#1d1811" stroke-width="1.2"/>
+        <path d="M84 22 q-8 -13 2 -20 q4 6 7 11 q7 -4 5 -13 q11 9 7 22 z" fill="#e0574a"/>
+        <g fill="#1d1811"><circle cx="130" cy="36" r="6"/><path d="M130 28 l1 -4 M130 44 l1 4 M122 36 l-4 1 M138 36 l4 1"/></g>
+        <path d="M160 8 l26 4 -26 4 4 -4 z" fill="#f5efdf"/>
+        <circle cx="188" cy="10" r="2" fill="#e0574a"/>
       </svg>
-      <div class="tag">Ukraine &middot; Kyiv</div>
-      <h2>STRIKE HITS KYIV SHOPPING CENTRE</h2>
-      <p>A Russian strike hit a <b>shopping centre in Kyiv</b> on <b>Thursday morning</b>,
-      killing at least <b>4 people</b>, the city&rsquo;s mayor said; the roof was hit in
-      the Obolon district. The <b>German embassy</b> was damaged in the same attacks.</p>
-      <p><b>Berlin summoned Russia&rsquo;s ambassador</b> over what it called a provocative
-      attack. Sources: Reuters / AP, 3 December 2026.</p>
+      <div class="tag">Strait of Hormuz</div>
+      <h2>TANKER HIT BY MINE, US DRONES STRUCK</h2>
+      <p>Iran&rsquo;s Guard said a <b>tanker hit a mine and caught fire</b>, and that it
+      <b>struck ships and US drones</b>. <b>Trump</b> weighs the response; unverified.
+      <span class="src">Reuters, 3 Dec.</span></p>
     </article>
 
-    <article class="item">
-      <svg class="pic" width="430" height="56" viewBox="0 0 430 56">
-        <!-- Oslo: Nobel medal, empty chair -->
-        <rect x="0" y="0" width="430" height="56" fill="#e9dfc6"/>
-        <!-- Nobel medal -->
-        <circle cx="90" cy="28" r="18" fill="#e8b64c" stroke="#b23a2e" stroke-width="2"/>
-        <text x="90" y="34" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#1d1811" text-anchor="middle">N</text>
-        <!-- empty chair -->
-        <g stroke="#1d1811" stroke-width="3" fill="none">
-          <path d="M220 14 v28 M220 14 h44 M264 14 v28 M220 32 h44 M224 42 l-6 14 M260 42 l6 14"/>
-        </g>
-        <text x="330" y="24" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1d1811" text-anchor="middle">CHAIR REMOVED</text>
-        <text x="330" y="40" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#b23a2e" text-anchor="middle">BY LABOUR PARTY</text>
-        <text x="330" y="52" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#1d1811" text-anchor="middle">NORWAY &middot; OSLO</text>
+    <article class="cell">
+      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
+        <rect x="0" y="0" width="206" height="46" fill="#e9dfc6"/>
+        <g stroke="#1d1811" stroke-width="1.5"><line x1="14" y1="40" x2="196" y2="40"/><line x1="14" y1="40" x2="14" y2="6"/></g>
+        <g fill="#b23a2e"><rect x="34" y="26" width="16" height="14"/><rect x="58" y="22" width="16" height="18"/><rect x="82" y="18" width="16" height="22"/><rect x="106" y="12" width="16" height="28"/><rect x="130" y="6" width="16" height="34"/></g>
+        <line x1="14" y1="16" x2="196" y2="16" stroke="#33549e" stroke-width="2" stroke-dasharray="4 3"/>
+        <text x="196" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#33549e" text-anchor="end">2&deg;C LINE</text>
+      </svg>
+      <div class="tag">Climate &middot; Copernicus</div>
+      <h2>NOVEMBER FIRST MONTH PAST 2&deg;C</h2>
+      <p>November was <b>+2.05&deg;C</b> above pre-industrial levels (Copernicus) &mdash; the
+      <b>first month ever</b> past the Paris mark. One month is not the long-term average.
+      <span class="src">Copernicus, 3 Dec.</span></p>
+    </article>
+
+    <article class="cell">
+      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
+        <rect x="0" y="0" width="206" height="46" fill="#2e3348"/>
+        <g fill="#f5efdf"><circle cx="14" cy="10" r="1.2"/><circle cx="60" cy="7" r="1"/><circle cx="196" cy="9" r="1.2"/></g>
+        <g stroke="#f5efdf" stroke-width="1.5"><line x1="0" y1="38" x2="206" y2="38"/></g>
+        <g><rect x="20" y="22" width="120" height="12" fill="#b23a2e"/><rect x="20" y="26" width="120" height="4" fill="#e8b64c"/>
+        <g fill="#1d1811"><rect x="26" y="16" width="10" height="6"/><rect x="46" y="16" width="10" height="6"/><rect x="66" y="16" width="10" height="6"/><rect x="86" y="16" width="10" height="6"/></g>
+        <circle cx="152" cy="28" r="5" fill="#1d1811"/><circle cx="166" cy="28" r="5" fill="#1d1811"/></g>
+        <text x="103" y="12" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#f5efdf" text-anchor="middle">TIANJIN &middot; ARMOURED TRAIN HOME</text>
+      </svg>
+      <div class="tag">North Korea &middot; China</div>
+      <h2>KIM WRAPS UP BEIJING VISIT</h2>
+      <p><b>Kim Jong Un</b> ended his three-day state visit, touring Tianjin port and a smart
+      factory before boarding his <b>armoured train home</b>. <span class="src">teleSUR, 3 Dec.</span></p>
+    </article>
+
+    <article class="cell">
+      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
+        <rect x="0" y="0" width="206" height="46" fill="#33549e"/>
+        <path d="M0 34 q12 -3 24 0 q12 3 24 0 q12 -3 24 0 q12 3 24 0 q12 -3 24 0 q12 3 24 0 q12 -3 24 0 q12 3 24 0" stroke="#7fa3c8" stroke-width="1.5" fill="none"/>
+        <path d="M20 30 l60 -8 30 12 -20 6 -50 2 -20 -12z" fill="#c9a86a"/>
+        <g fill="#1d1811"><circle cx="60" cy="18" r="2"/><circle cx="90" cy="14" r="2"/><circle cx="120" cy="20" r="2"/></g>
+        <text x="155" y="14" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#f5efdf" text-anchor="middle">224 FEARED DEAD</text>
+        <text x="155" y="26" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#f5efdf" text-anchor="middle">395 ABOARD</text>
+        <text x="155" y="38" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#f5efdf" text-anchor="middle">171 SAVED</text>
+      </svg>
+      <div class="tag">Mauritania &middot; Migration</div>
+      <h2>BOAT DISASTER OFF MAURITANIA</h2>
+      <p>A migrant boat from Senegal ran aground off Nouadhibou; <b>224 are feared dead</b>
+      of <b>395 aboard</b>, <b>171 survived</b>. It left Bargny on 21 Nov. <span class="src">BBC / IOM, 3 Dec.</span></p>
+    </article>
+
+  </section>
+
+  <!-- row B: four more illustrated stories -->
+  <section class="row4">
+
+    <article class="cell">
+      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
+        <rect x="0" y="0" width="206" height="46" fill="#e9dfc6"/>
+        <path d="M0 46 L40 14 L80 30 L120 8 L160 26 L206 12 L206 46 z" fill="#8a7a5c"/>
+        <path d="M120 8 L128 2 L136 8 z" fill="#f5efdf"/>
+        <text x="103" y="42" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#1d1811" text-anchor="middle">AUGUST GLACIER FLOODS &middot; NEPAL</text>
+      </svg>
+      <div class="tag">Nepal &middot; Disaster</div>
+      <h2>3,915 FLOOD MISSING DECLARED DEAD</h2>
+      <p>Nepal formally listed <b>3,915 people</b> missing in the August glacier floods as
+      dead &mdash; <b>3,292 Nepalis and 623 foreigners</b>. <span class="src">Straits Times, 3 Dec.</span></p>
+    </article>
+
+    <article class="cell">
+      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
+        <rect x="0" y="0" width="206" height="46" fill="#e9dfc6"/>
+        <circle cx="46" cy="23" r="15" fill="#e8b64c" stroke="#b23a2e" stroke-width="2"/>
+        <text x="46" y="29" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#1d1811" text-anchor="middle">N</text>
+        <g stroke="#1d1811" stroke-width="2.5" fill="none"><path d="M120 10 v22 M120 10 h34 M154 10 v22 M120 23 h34 M123 32 l-4 10 M151 32 l4 10"/></g>
+        <text x="188" y="18" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#b23a2e" text-anchor="middle">CHAIR</text>
+        <text x="188" y="30" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1d1811" text-anchor="middle">REMOVED</text>
       </svg>
       <div class="tag">Norway &middot; Nobel Peace Prize</div>
       <h2>NOBEL PEACE CHAIR OUSTED</h2>
-      <p>Norway&rsquo;s governing <b>Labour party removed J&oslash;rgen Watne Frydnes</b>
-      as head of the <b>Nobel Peace Prize committee</b> on Thursday. President
-      <b>Trump</b> said the ouster shows the prize is &ldquo;politically controlled&rdquo;.</p>
-      <p>Frydnes had chaired the committee that awards the prize each year in Oslo.
-      Sources: AP / Reuters, 3 December 2026.</p>
+      <p>Labour removed <b>J&oslash;rgen Watne Frydnes</b> as head of the Nobel Peace Prize
+      committee. <b>Trump</b> said it shows the prize is &ldquo;politically controlled&rdquo;.
+      <span class="src">AP / Reuters, 3 Dec.</span></p>
     </article>
 
-    <article class="item">
-      <svg class="pic" width="430" height="56" viewBox="0 0 430 56">
-        <!-- Washington: Capitol dome, gavel, rifle silhouette -->
-        <rect x="0" y="0" width="430" height="56" fill="#e9dfc6"/>
-        <!-- Capitol dome -->
-        <g fill="#1d1811">
-          <rect x="30" y="34" width="110" height="22"/>
-          <rect x="42" y="40" width="8" height="16"/><rect x="66" y="40" width="8" height="16"/>
-          <rect x="90" y="40" width="8" height="16"/><rect x="114" y="40" width="8" height="16"/>
-        </g>
-        <path d="M30 34 q40 -24 80 0 z" fill="#33549e"/>
-        <circle cx="70" cy="8" r="3" fill="#b23a2e"/>
-        <!-- documents -->
-        <g>
-          <rect x="190" y="10" width="60" height="40" fill="#f5efdf" stroke="#1d1811" stroke-width="1.5"/>
-          <path d="M198 22 h44 M198 30 h44 M198 38 h30" stroke="#1d1811" stroke-width="2"/>
-        </g>
-        <text x="340" y="24" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1d1811" text-anchor="middle">SENATE VOTES TO</text>
-        <text x="340" y="38" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1d1811" text-anchor="middle">RELEASE MORE FILES</text>
-        <text x="340" y="52" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="#b23a2e" text-anchor="middle">COURT DOUBTS RIFLE BAN</text>
+    <article class="cell">
+      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
+        <rect x="0" y="0" width="206" height="46" fill="#e9dfc6"/>
+        <g fill="#1d1811"><rect x="16" y="28" width="70" height="18"/><rect x="24" y="33" width="6" height="13"/><rect x="38" y="33" width="6" height="13"/><rect x="52" y="33" width="6" height="13"/><rect x="66" y="33" width="6" height="13"/></g>
+        <path d="M16 28 q35 -20 70 0 z" fill="#33549e"/>
+        <rect x="110" y="8" width="44" height="32" fill="#f5efdf" stroke="#1d1811" stroke-width="1.2"/>
+        <path d="M116 16 h32 M116 22 h32 M116 28 h22" stroke="#1d1811" stroke-width="1.8"/>
+        <text x="180" y="20" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#1d1811" text-anchor="middle">MORE</text>
+        <text x="180" y="32" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#b23a2e" text-anchor="middle">FILES</text>
       </svg>
       <div class="tag">Washington &middot; Congress &amp; Court</div>
       <h2>SENATE VOTES TO RELEASE EPSTEIN FILES</h2>
-      <p>The US Senate approved the <b>release of more Epstein files</b> on Thursday.
-      The Supreme Court sounded <b>sceptical of bans on AR-15-style rifles</b>, and
-      Nvidia chief <b>Jensen Huang</b> testified to the Senate on China.</p>
-      <p>Wall Street ended mixed after senators grilled Huang; Nvidia shares dipped.
-      Sources: Reuters / AP, 3 December 2026.</p>
+      <p>The Senate approved releasing <b>more Epstein files</b>; the Supreme Court sounded
+      sceptical of <b>AR-15 bans</b>, and Nvidia&rsquo;s <b>Huang</b> was grilled on China.
+      <span class="src">Reuters, 3 Dec.</span></p>
     </article>
 
-    <article class="item">
-      <svg class="pic" width="430" height="56" viewBox="0 0 430 56">
-        <!-- desert night: missile debris over Riyadh, a base in Rafah -->
-        <rect x="0" y="0" width="430" height="56" fill="#232a3d"/>
-        <g fill="#f5efdf"><circle cx="24" cy="12" r="1.5"/><circle cx="90" cy="8" r="1.3"/><circle cx="400" cy="16" r="1.3"/></g>
-        <!-- office tower hit by debris -->
-        <g>
-          <rect x="60" y="14" width="34" height="42" fill="#f5efdf"/>
-          <g fill="#232a3d"><rect x="68" y="20" width="6" height="6"/><rect x="80" y="20" width="6" height="6"/><rect x="68" y="32" width="6" height="6"/><rect x="80" y="32" width="6" height="6"/></g>
-          <path d="M70 14 q-6 -10 2 -12 q3 6 6 8 q6 -3 4 -8 q8 6 5 12 z" fill="#e0574a"/>
-        </g>
-        <!-- falling debris -->
-        <g stroke="#e8b64c" stroke-width="2">
-          <line x1="150" y1="6" x2="158" y2="22"/><line x1="180" y1="2" x2="174" y2="18"/>
-        </g>
-        <!-- tents of a stabilisation force base -->
-        <g fill="#c9a86a">
-          <path d="M260 42 l18 -12 18 12 z"/><path d="M310 42 l18 -12 18 12 z"/><path d="M360 42 l18 -12 18 12 z"/>
-        </g>
-        <text x="300" y="14" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#f5efdf" text-anchor="middle">4 SYRIAN OFFICERS KILLED</text>
-        <text x="300" y="54" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#e8b64c" text-anchor="middle">500 TROOPS FOR GAZA IN 60 DAYS</text>
+    <article class="cell">
+      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
+        <rect x="0" y="0" width="206" height="46" fill="#232a3d"/>
+        <g fill="#f5efdf"><circle cx="14" cy="10" r="1.2"/><circle cx="60" cy="7" r="1"/><circle cx="196" cy="9" r="1.2"/></g>
+        <rect x="16" y="12" width="22" height="34" fill="#f5efdf"/>
+        <g fill="#232a3d"><rect x="21" y="17" width="4" height="4"/><rect x="29" y="17" width="4" height="4"/><rect x="21" y="26" width="4" height="4"/><rect x="29" y="26" width="4" height="4"/></g>
+        <path d="M22 12 q-4 -8 2 -10 q2 5 4 7 q5 -3 3 -7 q6 5 4 10 z" fill="#e0574a"/>
+        <g stroke="#e8b64c" stroke-width="1.8"><line x1="60" y1="6" x2="66" y2="18"/><line x1="80" y1="2" x2="76" y2="14"/></g>
+        <g fill="#c9a86a"><path d="M110 40 l14 -10 14 10 z"/><path d="M146 40 l14 -10 14 10 z"/><path d="M182 40 l14 -10 14 10 z"/></g>
+        <text x="130" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#f5efdf" text-anchor="middle">4 SYRIAN OFFICERS KILLED</text>
       </svg>
       <div class="tag">Saudi Arabia &middot; Gaza</div>
       <h2>HOUTHI STRIKE KILLS SYRIA&rsquo;S NAVY CHIEF</h2>
-      <p>A Houthi strike in <b>Saudi Arabia</b> killed <b>Syria&rsquo;s navy commander</b>
-      and three other officers on Thursday, officials said; both governments blamed an
-      error in a training exercise. Debris from an intercepted missile hit a Riyadh
-      office tower, injuring <b>4</b>.</p>
-      <p>In Gaza, the US-led force commander said up to <b>500 troops</b> could deploy
-      within <b>60 days</b> from a Rafah base. Sources: AP / Reuters, 3 December 2026.</p>
+      <p>A Houthi strike killed <b>Syria&rsquo;s navy chief</b> and three officers; debris hit
+      a Riyadh tower, injuring <b>4</b>. Gaza force: <b>500 troops</b> in 60 days.
+      <span class="src">AP, 3 Dec.</span></p>
     </article>
 
   </section>
 
-  <!-- numbers + date check -->
+  <!-- numbers -->
+  <section class="numbers">
+    <span class="lbl">THE DAY IN NUMBERS</span> &nbsp; <b>30</b> stories &middot; <b>12</b> regions &middot; <b>4</b> killed in Kyiv &middot; <b>224</b> feared dead off Mauritania &middot; <b>3,915</b> declared dead in Nepal &middot; <b>177&ndash;65</b> India vote &middot; <b>+2.05&deg;C</b> November &middot; <b>$92.94</b> Brent
+  </section>
+
+  <!-- map -->
+  <section class="map">
+    <svg width="924" height="54" viewBox="0 0 924 54">
+      <rect x="0" y="0" width="924" height="54" fill="#efe8d3"/>
+      <!-- schematic continents -->
+      <g fill="#d3c7a4" stroke="#b3a888" stroke-width="0.8">
+        <path d="M8 8 L120 2 L210 6 L250 14 L268 22 L240 30 L210 28 L190 34 L150 36 L110 30 L60 26 L18 16 z"/>
+        <path d="M285 32 L320 30 L342 38 L336 48 L316 54 L296 48 L285 40 z"/>
+        <path d="M440 6 L480 2 L520 4 L542 10 L522 16 L480 16 L450 12 z"/>
+        <path d="M440 20 L480 16 L520 18 L546 26 L536 38 L510 48 L480 46 L460 36 L444 28 z"/>
+        <path d="M542 4 L620 2 L700 4 L780 8 L822 14 L800 22 L760 24 L720 20 L680 18 L640 16 L600 14 L560 12 L546 8 z"/>
+        <path d="M760 42 L800 38 L832 42 L820 50 L780 50 L760 46 z"/>
+      </g>
+      <!-- numbered dots: 1 Kyiv 2 Hormuz 3 Oslo 4 Delhi 5 Kathmandu 6 Beijing 7 Nouadhibou 8 Kivu 9 Washington 10 Brasilia 11 Caracas 12 Mackay -->
+      <g font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" text-anchor="middle">
+        <g><circle cx="540" cy="11" r="6.5" fill="#b23a2e"/><text x="540" y="14" fill="#f5efdf">1</text></g>
+        <g><circle cx="607" cy="21" r="6.5" fill="#b23a2e"/><text x="607" y="24" fill="#f5efdf">2</text></g>
+        <g><circle cx="489" cy="7" r="6.5" fill="#b23a2e"/><text x="489" y="10" fill="#f5efdf">3</text></g>
+        <g><circle cx="660" cy="20" r="6.5" fill="#b23a2e"/><text x="660" y="23" fill="#f5efdf">4</text></g>
+        <g><circle cx="681" cy="20" r="6.5" fill="#b23a2e"/><text x="681" y="23" fill="#f5efdf">5</text></g>
+        <g><circle cx="761" cy="15" r="6.5" fill="#b23a2e"/><text x="761" y="18" fill="#f5efdf">6</text></g>
+        <g><circle cx="418" cy="23" r="6.5" fill="#b23a2e"/><text x="418" y="26" fill="#f5efdf">7</text></g>
+        <g><circle cx="537" cy="33" r="6.5" fill="#b23a2e"/><text x="537" y="36" fill="#f5efdf">8</text></g>
+        <g><circle cx="264" cy="16" r="6.5" fill="#b23a2e"/><text x="264" y="19" fill="#f5efdf">9</text></g>
+        <g><circle cx="339" cy="39" r="6.5" fill="#b23a2e"/><text x="339" y="42" fill="#f5efdf">10</text></g>
+        <g><circle cx="290" cy="28" r="6.5" fill="#b23a2e"/><text x="290" y="31" fill="#f5efdf">11</text></g>
+        <g><circle cx="845" cy="41" r="6.5" fill="#b23a2e"/><text x="845" y="44" fill="#f5efdf">12</text></g>
+      </g>
+    </svg>
+    <div class="cap"><b>WHERE IT HAPPENED &mdash; 12 REGIONS:</b> 1 Kyiv &middot; 2 Hormuz &middot; 3 Oslo &middot; 4 Delhi &middot; 5 Kathmandu &middot; 6 Beijing &middot; 7 Nouadhibou &middot; 8 Kivu &middot; 9 Washington &middot; 10 Bras&iacute;lia &middot; 11 Caracas &middot; 12 Mackay</div>
+  </section>
+
+  <!-- day timeline -->
+  <section class="timeline">
+    <div class="slot">
+      <div class="when">&#9728; Morning</div>
+      <p><b>Kyiv mall hit</b> before 9 a.m., minutes after the all-clear; <b>Hormuz mine</b> claim breaks.</p>
+    </div>
+    <div class="slot">
+      <div class="when">&#9788; Midday</div>
+      <p><b>India votes 177&ndash;65</b> to grow parliament; <b>Nepal declares 3,915 dead</b>; EU curbs Russian visas.</p>
+    </div>
+    <div class="slot">
+      <div class="when">&#9728; Afternoon</div>
+      <p><b>Kim boards his train home</b>; <b>Europa Clipper</b> swings past Earth toward Jupiter.</p>
+    </div>
+    <div class="slot">
+      <div class="when">&#9790; Evening</div>
+      <p><b>Senate votes Epstein files</b>; Wall St closes mixed; <b>yen breaches 161</b> to the dollar.</p>
+    </div>
+  </section>
+
+  <!-- briefs 10-30 -->
+  <section class="briefs">
+    <div class="col">
+      <p class="brief"><span class="n">10</span> <b>EU curbs Russian visas.</b> Ministers agree an 8-step plan to cut non-essential Russian travel to a minimum. <i>Reuters</i></p>
+      <p class="brief"><span class="n">11</span> <b>US jobless claims hit 181,000,</b> the lowest since 1969, in a surprisingly tight labour market. <i>UPI</i></p>
+      <p class="brief"><span class="n">12</span> <b>Europa Clipper flies past Earth,</b> ~3,200 km off Africa, calibrating nine instruments en route to Jupiter. <i>NASA</i></p>
+      <p class="brief"><span class="n">13</span> <b>1,700+ flee DR Congo.</b> Rebels push at least 1,725 people from South Kivu into Burundi in 72 hours. <i>IRC</i></p>
+      <p class="brief"><span class="n">14</span> <b>Brazil enacts security overhaul:</b> unified national policing and tougher anti-gang laws. <i>Rio Times</i></p>
+      <p class="brief"><span class="n">15</span> <b>M5.3 quake off Queensland.</b> A shallow tremor off Mackay rattled 1,700 km of coast; no tsunami threat. <i>ABC</i></p>
+      <p class="brief"><span class="n">16</span> <b>Pentagon: China tested a space weapon.</b> A kinetic anti-satellite test in late October, confirmed 2&ndash;3 Dec. <i>BBC</i></p>
+    </div>
+    <div class="col">
+      <p class="brief"><span class="n">17</span> <b>Strongest El Ni&ntilde;o since 1950</b> forecast by the UN weather agency. <i>WMO</i></p>
+      <p class="brief"><span class="n">18</span> <b>EU faults Meta on AI scam ads,</b> the Commission says, in a formal finding. <i>Reuters</i></p>
+      <p class="brief"><span class="n">19</span> <b>Trump signs energy permitting law,</b> a bipartisan bill to speed up energy projects. <i>AP</i></p>
+      <p class="brief"><span class="n">20</span> <b>BHP &amp; Lundin approve an $8.7bn copper-gold mine,</b> one of the decade&rsquo;s biggest. <i>Reuters</i></p>
+      <p class="brief"><span class="n">21</span> <b>Brent falls 2.5% to $92.94</b> on US supply; Wall St mixed, Nasdaq +0.3%, Dow +0.2%. <i>Reuters</i></p>
+      <p class="brief"><span class="n">22</span> <b>Yen breaches 161 to the dollar;</b> US and Japan hold foreign-exchange talks. <i>Reuters</i></p>
+      <p class="brief"><span class="n">23</span> <b>Six MPs back Eisenkot&rsquo;s bid to oust Netanyahu,</b> widening Israel&rsquo;s leadership fight. <i>Haaretz</i></p>
+    </div>
+    <div class="col">
+      <p class="brief"><span class="n">24</span> <b>Hezbollah supporters clash with the army in Beirut,</b> raising tensions in Lebanon. <i>Reuters</i></p>
+      <p class="brief"><span class="n">25</span> <b>Malaysia court acquits ex-PM Muhyiddin</b> of sedition in a high-court ruling. <i>Reuters</i></p>
+      <p class="brief"><span class="n">26</span> <b>Chess: Game 8 drawn;</b> Sindarov leads the World Championship 5&ndash;3. <i>FIDE</i></p>
+      <p class="brief"><span class="n">27</span> <b>DeepSeek limits open-source models,</b> tightening access to its newest releases. <i>Reuters</i></p>
+      <p class="brief"><span class="n">28</span> <b>China unveils a light stealth fighter,</b> a new single-engine design shown in public. <i>Reuters</i></p>
+      <p class="brief"><span class="n">29</span> <b>Venezuela&rsquo;s Gonz&aacute;lez returns from exile,</b> landing back in Caracas. <i>AP</i></p>
+      <p class="brief"><span class="n">30</span> <b>Joint force retakes Carrefour power plant</b> in Haiti, restoring power to the capital area. <i>AP</i></p>
+    </div>
+  </section>
+
+  <!-- date check -->
   <section class="check">
-    <div class="row"><span class="lbl">THE DAY IN NUMBERS</span> &nbsp; <b>4</b> killed in Kyiv &middot; <b>3,915</b> declared dead in Nepal &middot; <b>500</b> troops for Gaza &middot; <b>+2.05&deg;C</b> November heat &middot; <b>177&ndash;65</b> India vote</div>
-    <div class="row"><span class="lbl">DATE CHECK</span> &nbsp; Every story above was first reported <b>Thursday 3 December 2026</b>. NOT today&rsquo;s news: Spain&rsquo;s election (29 Nov) &middot; the third tanker claim (29 Nov) &middot; Pakistan&rsquo;s troop deployment (29 Nov) &middot; nothing here happened before 3 December.</div>
+    <div class="row"><span class="lbl">DATE CHECK</span> &nbsp; Every story above happened or was <b>first reported Thursday 3 December 2026</b>. The Mauritania toll and Nepal declaration are 3 Dec announcements about earlier events.</div>
+    <div class="row"><span class="lbl">NOT TODAY&rsquo;S NEWS</span> &nbsp; Spain&rsquo;s election (29 Nov) &middot; the third tanker claim (29 Nov) &middot; Pakistan&rsquo;s troop deployment (29 Nov) &middot; the space-weapon test was late Oct.</div>
   </section>
 
   <!-- ticker -->
   <footer class="wire">
     <div class="label">Also today</div>
-    <div class="text">Nepal declares <b>3,915</b> missing from August floods legally dead
-    <span class="sep">&middot;</span> India votes to <b>expand parliament</b> and redraw the map, 177&ndash;65
-    <span class="sep">&middot;</span> Europa Clipper <b>slingshots past Earth</b> toward Jupiter
-    <span class="sep">&middot;</span> November heat <b>+2.05&deg;C</b>, a monthly record
-    <span class="sep">&middot;</span> DeepSeek <b>limits open-source models</b>
-    <span class="sep">&middot;</span> China unveils a <b>light stealth fighter</b>
-    <span class="sep">&middot;</span> Venezuela&rsquo;s Gonz&aacute;lez <b>returns from exile</b></div>
+    <div class="text">Winter storm floods <b>67 Gaza tent camps</b>, 4,902 families affected
+    <span class="sep">&middot;</span> <b>30 stories &middot; 12 regions &middot; 10 drawn scenes &middot; day timeline</b></div>
   </footer>
 
 </div></div>
