@@ -6,9 +6,16 @@
 
 A make.fun [news-image-20261203](https://make.fun/bounty/news-image-20261203) entry: the whole
 of one day's world news — Thursday 3 December 2026 — summed up as a single broadsheet
-front page in one 1024×1024 image. **v3: 41 sourced stories across 16 regions, 14 drawn
-scenes, a world map, a morning-to-evening day timeline, and a two-way DATE CHECK** (v2 had
-30 stories, 12 regions and 10 drawn scenes; v1 had 12 stories and no map or timeline).
+front page in one 1024×1024 image. **v4: same 41 stories, re-laid-out for
+legibility** — scene illustrations half as tall again (34px, so the figures
+and labels inside them read), every illustrated story trimmed to two lines
+with a bare outlet source, a taller lead illustration with its caption clear
+of the flame, a larger numbers strip and day timeline, bigger map dots with
+the Delhi/Kathmandu and Addis/Nairobi collisions fixed and a two-line region
+key, and a tinted, red-ruled DATE CHECK. **v3: 41 sourced stories across 16
+regions, 14 drawn scenes, a world map, a morning-to-evening day timeline,
+and a two-way DATE CHECK** (v2 had 30 stories, 12 regions and 10 drawn
+scenes; v1 had 12 stories and no map or timeline).
 
 ## What the image shows
 
@@ -23,15 +30,15 @@ November the **first month past 2°C** at +2.05°C (Copernicus); **Kim Jong Un**
 Beijing visit (teleSUR); the migrant boat disaster off **Mauritania**, 224 feared dead of 395
 aboard (BBC / IOM); **Nepal** declaring 3,915 flood missing dead (Straits Times); the **Nobel
 Peace Prize chair ousted** (AP / Reuters); the US Senate voting to release **more Epstein
-files**, the Supreme Court sceptical of AR-15 bans, Nvidia's Huang grilled on China (Reuters);
+files**, the Supreme Court sceptical of AR-15 bans (Reuters);
 and the Houthi strike killing **Syria's navy chief**, with a Gaza force of 500 troops in 60
 days (AP). New in v3: **Warren Buffett dies at 96** (BBC / CNBC); **Ethiopia votes to go
-presidential** in 2027, Abiy to become president in April (BBC / Al Jazeera); South Korea's
+presidential** in 2027, Abiy tipped to be its president (BBC); South Korea's
 top court upholding ex-first lady **Kim Keon Hee's five-year term** (Reuters); and **Bitcoin
 falling 9%** after tech firms and the NSA urged quantum-proof encryption (CNBC).
 
-**The day in numbers:** 41 stories · 16 regions · 4 killed in Kyiv · 224 feared dead off
-Mauritania · 3,915 declared dead in Nepal · +2.05°C November · Buffett, 96 · Bitcoin −9%.
+**The day in numbers:** 41 stories · 16 regions · 4 killed in Kyiv · 224 dead off
+Mauritania · 3,915 dead in Nepal · +2.05°C November · Buffett, 96 · Bitcoin −9%.
 
 **Where it happened — a world map** with 16 numbered regions: Kyiv, Hormuz, Oslo, Delhi,
 Kathmandu, Beijing, Nouadhibou, Kivu, Washington, Brasília, Caracas, Mackay, Seoul, Addis
@@ -67,7 +74,7 @@ Pentagon's confirmation).
 `design.html` is the broadsheet front page — HTML plus inline SVG illustration, rendered
 with headless Chromium (Playwright) to `entry.png`, exactly 1024×1024 and under 1 MiB. The
 render stamps a PNG tEXt chunk (`Stories: 41`) into the image so the program can tell the
-dense v3 picture from the sparser v2 render. `main.ts` (Node 22, standard library only)
+dense v4 picture from the sparser v2 render. `main.ts` (Node 22, standard library only)
 verifies the picture — PNG signature, IHDR dimensions and checksum, every chunk's CRC, the
 "Stories: 41" stamp, a floor on compressed image data, a valid IEND tail — and copies it
 byte-for-byte to the output directory, printing its SHA-256 so two runs can be confirmed

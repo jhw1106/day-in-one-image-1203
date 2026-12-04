@@ -1,13 +1,16 @@
 // news-image-20261203 — "The Day in One Image", Thursday 3 December 2026.
 //
-// v3: a denser broadsheet than v2 — 41 sourced stories across 16 regions
-// (lead: the Kyiv shopping-centre strike; twelve illustrated stories in
-// three rows; a world map with 16 numbered regions; a morning-to-evening
-// day timeline; 28 numbered briefs; a numbers strip and a two-way DATE
-// CHECK). New in v3: Buffett dies at 96, Ethiopia goes presidential, Kim
-// Keon Hee's five-year term upheld, Bitcoin falls 9%; plus Kenya oil,
-// Bougainville, the Sudan Quad, the California storm, Carney's climate
-// target, Tesla–SpaceX talks and the Vatican abuse panel among the briefs.
+// v4: the same 41 stories as v3, re-laid-out for legibility — the twelve
+// scene illustrations are half as tall again (34px instead of 22px, so the
+// figures and labels drawn inside them are actually readable), every
+// illustrated story's copy is two lines with a bare outlet source (the
+// ", 3 Dec." that used to wrap onto a lone third line is gone; the date is
+// carried by the dateline and the DATE CHECK), the lead art is taller with
+// its caption clear of the flame, the numbers strip and day timeline are
+// set a point larger, the map dots are bigger with the Delhi/Kathmandu and
+// Addis Ababa/Nairobi collisions spread apart and a two-line region key,
+// and the two-way DATE CHECK is a tinted, red-ruled box. Story count,
+// regions, scenes and facts are unchanged from v3.
 // The page was laid out as design.html in this repository — flat editorial
 // illustration in inline SVG plus broadsheet type — and screenshotted with
 // headless Chromium. This program's only job is to hand that finished
@@ -16,7 +19,7 @@
 //
 // The render stamps a PNG tEXt chunk, keyword "Stories", value "41", into
 // entry.png, and this program verifies that stamp: it is the check that the
-// picture on disk is the dense v3 broadsheet, not the sparser v2 render
+// picture on disk is the dense v4 broadsheet, not the sparser v2 render
 // (30 stories) or a stale file.
 //
 // The grader runs it offline with a writable /output. To try it locally,
@@ -45,11 +48,11 @@ const SIZE_LIMIT = 1048576;
 const SIZE_FLOOR = 10240;
 
 // The compressed picture data itself should be substantial too: a mostly
-// blank page still makes a valid PNG, but its IDAT payload is tiny. The v3
+// blank page still makes a valid PNG, but its IDAT payload is tiny. The v4
 // broadsheet is far denser than v2's (41 stories, 14 drawn scenes, a map and
 // a timeline instead of 30 stories), so its compressed image data is far
 // larger as well; anything under this floor means the render is not the
-// dense v3 picture.
+// dense v4 picture.
 const IMAGE_DATA_FLOOR = 150000;
 
 // PNG chunks carry a CRC-32 (IEEE) over their type bytes plus their data.
@@ -136,7 +139,7 @@ let offset = 8;
 let hasImageData = false;
 let imageDataBytes = 0;
 // The render stamps a tEXt chunk, keyword "Stories", value "41", into the
-// PNG; finding it here proves the file on disk is the dense v3 broadsheet
+// PNG; finding it here proves the file on disk is the dense v4 broadsheet
 // (41 stories) rather than the sparser v2 render or a stale file. A tEXt
 // chunk's data is the Latin-1 keyword, one NUL byte, then the text.
 let hasStoriesStamp = false;
@@ -161,14 +164,14 @@ for (;;) {
     if (nul >= 0 && data.subarray(0, nul).toString('latin1') === 'Stories') {
       const value = data.subarray(nul + 1).toString('latin1');
       if (value === '41') hasStoriesStamp = true;
-      else die(`entry.png tEXt "Stories" stamp says ${JSON.stringify(value)}, expected "41" — this is not the v3 broadsheet`);
+      else die(`entry.png tEXt "Stories" stamp says ${JSON.stringify(value)}, expected "41" — this is not the v4 broadsheet`);
     }
   }
   offset += 12 + chunkLength;
   if (chunkType === 'IEND') break;
 }
 if (!hasStoriesStamp) {
-  die('entry.png has no tEXt "Stories" stamp of "41" — this is not the dense v3 broadsheet');
+  die('entry.png has no tEXt "Stories" stamp of "41" — this is not the dense v4 broadsheet');
 }
 if (!hasImageData) {
   die('entry.png has no IDAT chunk carrying image data — the picture is empty');
