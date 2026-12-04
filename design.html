@@ -28,7 +28,7 @@
   }
   .topline .brand { color: #b23a2e; font-weight: bold; letter-spacing: .28em; }
   .masthead {
-    text-align: center; font-size: 31px; font-weight: 900;
+    text-align: center; font-size: 29px; font-weight: 900;
     letter-spacing: .01em; line-height: 1.05; padding: 1px 0 0;
   }
   .masthead .rd { color: #b23a2e; }
@@ -46,10 +46,10 @@
     font-weight: bold; letter-spacing: .28em; text-transform: uppercase; color: #b23a2e;
   }
   .lead-head {
-    text-align: center; font-size: 30px; font-weight: 900;
+    text-align: center; font-size: 28px; font-weight: 900;
     line-height: 1.04; padding: 1px 0 2px; letter-spacing: .005em;
   }
-  .lead-head .sub { font-size: 18px; letter-spacing: .02em; }
+  .lead-head .sub { font-size: 17px; letter-spacing: .02em; }
   .lead-art { display: block; margin: 0 auto; }
   .lead-copy {
     font-size: 13px; line-height: 1.3; color: #2a241a;
@@ -65,29 +65,29 @@
   /* four-across illustrated rows */
   .row4 {
     display: grid; grid-template-columns: 1fr 1fr 1fr 1fr;
-    column-gap: 14px; margin-top: 3px; padding-top: 4px;
+    column-gap: 14px; margin-top: 1px; padding-top: 2px;
     border-top: 2.5px solid #1d1811;
   }
   .row4 + .row4 { border-top: 1px solid #b3a888; }
   .cell { border-right: 1px solid #b3a888; padding-right: 12px; }
   .cell:last-child { border-right: none; padding-right: 0; }
-  .cell .pic { display: block; margin: 0 auto 2px; width: 100%; height: 36px; }
+  .cell .pic { display: block; margin: 0 auto 2px; width: 100%; height: 22px; }
   .cell .tag {
     font-family: Arial, Helvetica, sans-serif; font-size: 10px; font-weight: bold;
     letter-spacing: .14em; text-transform: uppercase; color: #b23a2e;
     text-align: center; padding-bottom: 2px;
   }
   .cell h2 {
-    font-size: 14px; font-weight: 900; line-height: 1.12;
+    font-size: 13px; font-weight: 900; line-height: 1.12;
     text-align: center; padding-bottom: 2px;
   }
-  .cell p { font-size: 11px; line-height: 1.25; color: #2b2519; text-align: justify; }
+  .cell p { font-size: 10.5px; line-height: 1.18; color: #2b2519; text-align: justify; }
   .cell p b { color: #1d1811; }
 
   /* numbers strip */
   .numbers {
     border-top: 1.5px solid #1d1811; border-bottom: 1.5px solid #1d1811;
-    margin-top: 4px; padding: 3px 4px;
+    margin-top: 3px; padding: 2px 4px;
     font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; line-height: 1.4;
     color: #2b2519; text-align: center;
   }
@@ -95,17 +95,18 @@
   .numbers b { color: #1d1811; }
 
   /* map strip */
-  .map { margin-top: 3px; }
+  .map { margin-top: 2px; }
   .map svg { display: block; }
   .map .cap {
-    font-family: Arial, Helvetica, sans-serif; font-size: 9px; line-height: 1.35;
+    font-family: Arial, Helvetica, sans-serif; font-size: 8px; line-height: 1.35;
     color: #4a4234; text-align: center; letter-spacing: .02em; padding-top: 1px;
+    white-space: nowrap;
   }
   .map .cap b { color: #b23a2e; }
 
   /* day timeline */
   .timeline {
-    display: flex; gap: 0; margin-top: 3px; padding-top: 3px;
+    display: flex; gap: 0; margin-top: 2px; padding-top: 2px;
     border-top: 1.5px solid #1d1811;
   }
   .slot { flex: 1; padding: 0 10px; border-right: 1px solid #b3a888; }
@@ -121,36 +122,36 @@
   /* briefs, three columns */
   .briefs {
     display: grid; grid-template-columns: 1fr 1fr 1fr;
-    column-gap: 16px; margin-top: 4px; padding-top: 4px;
+    column-gap: 16px; margin-top: 3px; padding-top: 3px;
     border-top: 2.5px solid #1d1811; flex: 1;
   }
   .briefs .col { display: flex; flex-direction: column; justify-content: space-between; }
-  .brief { font-size: 10px; line-height: 1.22; color: #2b2519; text-align: left; }
+  .brief { font-size: 10px; line-height: 1.18; color: #2b2519; text-align: left; }
   .brief b { color: #1d1811; }
   .brief .n { color: #b23a2e; font-weight: bold; font-family: Arial, Helvetica, sans-serif; }
   .brief i { color: #4a4234; font-style: normal; font-family: Arial, Helvetica, sans-serif; font-size: 9px; }
 
   /* date check */
   .check {
-    border: 1.5px solid #1d1811; margin-top: 4px; padding: 3px 12px 4px;
+    border: 1.5px solid #1d1811; margin-top: 3px; padding: 2px 12px 3px;
     font-family: Arial, Helvetica, sans-serif;
   }
-  .check .row { font-size: 10.5px; line-height: 1.4; color: #2b2519; }
+  .check .row { font-size: 10.5px; line-height: 1.3; color: #2b2519; }
   .check .row + .row { border-top: 1px solid #b3a888; margin-top: 2px; padding-top: 2px; }
   .check .lbl { font-weight: bold; color: #b23a2e; letter-spacing: .08em; }
   .check b { color: #1d1811; }
 
   /* bottom wire */
   .wire {
-    background: #1d1811; color: #f5efdf; margin-top: 4px;
+    background: #1d1811; color: #f5efdf; margin-top: 3px;
     font-family: Arial, Helvetica, sans-serif;
-    padding: 4px 13px 5px; display: flex; gap: 13px; align-items: stretch;
+    padding: 3px 13px 4px; display: flex; gap: 13px; align-items: stretch;
   }
   .wire .label {
-    flex: 0 0 88px; border-right: 1px solid #6e6455;
-    font-size: 10.5px; font-weight: bold; letter-spacing: .12em;
+    flex: 0 0 96px; border-right: 1px solid #6e6455;
+    font-size: 10px; font-weight: bold; letter-spacing: .12em;
     text-transform: uppercase; line-height: 1.5; padding-right: 9px;
-    display: flex; align-items: center;
+    display: flex; align-items: center; white-space: nowrap;
   }
   .wire .text { font-size: 10.5px; line-height: 1.4; letter-spacing: .02em; text-transform: uppercase; }
   .wire .sep { color: #e0574a; font-weight: bold; }
@@ -176,7 +177,7 @@
     <div class="lead-kicker">Ukraine &middot; Third straight day of daylight strikes</div>
     <h1 class="lead-head">KYIV MALL HIT, FOUR KILLED<br><span class="sub">RUSSIA BOMBS THE CAPITAL FOR A THIRD DAY RUNNING</span></h1>
 
-    <svg class="lead-art" width="924" height="56" viewBox="0 0 924 56">
+    <svg class="lead-art" width="924" height="34" viewBox="0 0 924 56" preserveAspectRatio="none">
       <rect x="0" y="0" width="924" height="56" fill="#2e3348"/>
       <g fill="#f5efdf" opacity="0.8"><circle cx="30" cy="9" r="1.4"/><circle cx="890" cy="11" r="1.4"/><circle cx="700" cy="7" r="1.2"/></g>
       <!-- Oasis shopping centre, roof hit -->
@@ -215,9 +216,9 @@
 
     <p class="lead-copy"><span class="dropcap">A</span> Russian strike hit the roof of the
     <b>Oasis shopping centre</b> in Kyiv&rsquo;s Obolon district on <b>Thursday</b>, killing
-    <b>4 people</b> and injuring at least 12. It was the <b>third straight day</b> of daytime
-    strikes: on Wednesday, attacks across Ukraine killed <b>24 people</b> and injured 90,
-    hitting the opera and damaging the <b>German embassy</b>. <span class="src">AP / Reuters, 3 Dec.</span></p>
+    <b>4 people</b> and injuring at least 12 &mdash; the <b>third straight day</b> of daytime
+    strikes. On Wednesday, attacks across Ukraine killed <b>24 people</b> and injured 90.
+    <span class="src">AP / Reuters, 3 Dec.</span></p>
   </section>
 
   <!-- row A: four illustrated stories -->
@@ -235,10 +236,9 @@
         <circle cx="188" cy="10" r="2" fill="#e0574a"/>
       </svg>
       <div class="tag">Strait of Hormuz</div>
-      <h2>TANKER HIT BY MINE, US DRONES STRUCK</h2>
+      <h2>TANKER MINED IN HORMUZ</h2>
       <p>Iran&rsquo;s Guard said a <b>tanker hit a mine and caught fire</b>, and that it
-      <b>struck ships and US drones</b>. <b>Trump</b> weighs the response; unverified.
-      <span class="src">Reuters, 3 Dec.</span></p>
+      <b>struck ships and US drones</b>. <span class="src">Reuters, 3 Dec.</span></p>
     </article>
 
     <article class="cell">
@@ -250,10 +250,9 @@
         <text x="196" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#33549e" text-anchor="end">2&deg;C LINE</text>
       </svg>
       <div class="tag">Climate &middot; Copernicus</div>
-      <h2>NOVEMBER FIRST MONTH PAST 2&deg;C</h2>
-      <p>November was <b>+2.05&deg;C</b> above pre-industrial levels (Copernicus) &mdash; the
-      <b>first month ever</b> past the Paris mark. One month is not the long-term average.
-      <span class="src">Copernicus, 3 Dec.</span></p>
+      <h2>NOVEMBER FIRST PAST 2&deg;C</h2>
+      <p>November was <b>+2.05&deg;C</b> above pre-industrial levels &mdash; the
+      <b>first month ever</b> past the Paris mark. <span class="src">Copernicus, 3 Dec.</span></p>
     </article>
 
     <article class="cell">
@@ -267,7 +266,7 @@
         <text x="103" y="12" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#f5efdf" text-anchor="middle">TIANJIN &middot; ARMOURED TRAIN HOME</text>
       </svg>
       <div class="tag">North Korea &middot; China</div>
-      <h2>KIM WRAPS UP BEIJING VISIT</h2>
+      <h2>KIM ENDS BEIJING VISIT</h2>
       <p><b>Kim Jong Un</b> ended his three-day state visit, touring Tianjin port and a smart
       factory before boarding his <b>armoured train home</b>. <span class="src">teleSUR, 3 Dec.</span></p>
     </article>
@@ -283,9 +282,9 @@
         <text x="155" y="38" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#f5efdf" text-anchor="middle">171 SAVED</text>
       </svg>
       <div class="tag">Mauritania &middot; Migration</div>
-      <h2>BOAT DISASTER OFF MAURITANIA</h2>
+      <h2>224 DEAD OFF MAURITANIA</h2>
       <p>A migrant boat from Senegal ran aground off Nouadhibou; <b>224 are feared dead</b>
-      of <b>395 aboard</b>, <b>171 survived</b>. It left Bargny on 21 Nov. <span class="src">BBC / IOM, 3 Dec.</span></p>
+      of <b>395 aboard</b>, <b>171 survived</b>. <span class="src">BBC / IOM, 3 Dec.</span></p>
     </article>
 
   </section>
@@ -301,7 +300,7 @@
         <text x="103" y="42" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#1d1811" text-anchor="middle">AUGUST GLACIER FLOODS &middot; NEPAL</text>
       </svg>
       <div class="tag">Nepal &middot; Disaster</div>
-      <h2>3,915 FLOOD MISSING DECLARED DEAD</h2>
+      <h2>3,915 DECLARED DEAD</h2>
       <p>Nepal formally listed <b>3,915 people</b> missing in the August glacier floods as
       dead &mdash; <b>3,292 Nepalis and 623 foreigners</b>. <span class="src">Straits Times, 3 Dec.</span></p>
     </article>
@@ -318,7 +317,7 @@
       <div class="tag">Norway &middot; Nobel Peace Prize</div>
       <h2>NOBEL PEACE CHAIR OUSTED</h2>
       <p>Labour removed <b>J&oslash;rgen Watne Frydnes</b> as head of the Nobel Peace Prize
-      committee. <b>Trump</b> said it shows the prize is &ldquo;politically controlled&rdquo;.
+      committee. <b>Trump</b> called the prize &ldquo;politically controlled&rdquo;.
       <span class="src">AP / Reuters, 3 Dec.</span></p>
     </article>
 
@@ -332,11 +331,10 @@
         <text x="180" y="20" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#1d1811" text-anchor="middle">MORE</text>
         <text x="180" y="32" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#b23a2e" text-anchor="middle">FILES</text>
       </svg>
-      <div class="tag">Washington &middot; Congress &amp; Court</div>
-      <h2>SENATE VOTES TO RELEASE EPSTEIN FILES</h2>
+      <div class="tag">Washington &middot; Congress</div>
+      <h2>SENATE: EPSTEIN FILES OUT</h2>
       <p>The Senate approved releasing <b>more Epstein files</b>; the Supreme Court sounded
-      sceptical of <b>AR-15 bans</b>, and Nvidia&rsquo;s <b>Huang</b> was grilled on China.
-      <span class="src">Reuters, 3 Dec.</span></p>
+      sceptical of <b>AR-15 bans</b>. <span class="src">Reuters, 3 Dec.</span></p>
     </article>
 
     <article class="cell">
@@ -351,22 +349,91 @@
         <text x="130" y="12" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#f5efdf" text-anchor="middle">4 SYRIAN OFFICERS KILLED</text>
       </svg>
       <div class="tag">Saudi Arabia &middot; Gaza</div>
-      <h2>HOUTHI STRIKE KILLS SYRIA&rsquo;S NAVY CHIEF</h2>
+      <h2>SYRIA NAVY CHIEF KILLED</h2>
       <p>A Houthi strike killed <b>Syria&rsquo;s navy chief</b> and three officers; debris hit
-      a Riyadh tower, injuring <b>4</b>. Gaza force: <b>500 troops</b> in 60 days.
-      <span class="src">AP, 3 Dec.</span></p>
+      a Riyadh tower, injuring <b>4</b>. <span class="src">AP, 3 Dec.</span></p>
+    </article>
+
+  </section>
+
+  <!-- row C: four NEW illustrated stories -->
+  <section class="row4">
+
+    <article class="cell">
+      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
+        <rect x="0" y="0" width="206" height="46" fill="#1d2a3a"/>
+        <circle cx="42" cy="23" r="16" fill="#e8b64c" stroke="#f5efdf" stroke-width="1.5"/>
+        <text x="42" y="30" font-family="Georgia, serif" font-size="19" font-weight="bold" fill="#1d1811" text-anchor="middle">B</text>
+        <text x="70" y="20" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#f5efdf">WARREN BUFFETT</text>
+        <text x="70" y="35" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#e8b64c">DIES AT 96</text>
+        <text x="188" y="42" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#7fa3c8" text-anchor="end">OMAHA</text>
+      </svg>
+      <div class="tag">Omaha &middot; Business</div>
+      <h2>BUFFETT DIES AT 96</h2>
+      <p>Investor <b>Warren Buffett</b> died at <b>96</b>; he pledged to give away over
+      <b>99% of his wealth</b>, about $158bn. <span class="src">BBC / CNBC, 3 Dec.</span></p>
+    </article>
+
+    <article class="cell">
+      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
+        <rect x="0" y="0" width="206" height="15" fill="#1f7a3a"/>
+        <rect x="0" y="15" width="206" height="16" fill="#e8b64c"/>
+        <rect x="0" y="31" width="206" height="15" fill="#b23a2e"/>
+        <rect x="86" y="10" width="34" height="26" fill="#f5efdf" stroke="#1d1811" stroke-width="1.5"/>
+        <rect x="96" y="6" width="14" height="5" fill="#f5efdf" stroke="#1d1811" stroke-width="1"/>
+        <text x="103" y="44" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1d1811" text-anchor="middle">BALLOT BOX</text>
+      </svg>
+      <div class="tag">Ethiopia &middot; Politics</div>
+      <h2>PRESIDENTIAL ETHIOPIA</h2>
+      <p>Parliament voted to switch to a <b>presidential system</b> in 2027; <b>Abiy Ahmed</b>
+      is expected to become president in April. <span class="src">BBC / Al Jazeera, 3 Dec.</span></p>
+    </article>
+
+    <article class="cell">
+      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
+        <rect x="0" y="0" width="206" height="46" fill="#2e3348"/>
+        <g fill="#f5efdf"><circle cx="14" cy="10" r="1.2"/><circle cx="196" cy="9" r="1.2"/></g>
+        <!-- courthouse columns -->
+        <g fill="#f5efdf"><rect x="20" y="14" width="8" height="24"/><rect x="40" y="14" width="8" height="24"/><rect x="60" y="14" width="8" height="24"/></g>
+        <rect x="14" y="10" width="62" height="5" fill="#e8b64c"/>
+        <rect x="14" y="38" width="62" height="4" fill="#e8b64c"/>
+        <!-- gavel -->
+        <g transform="rotate(35 150 22)"><rect x="138" y="14" width="26" height="10" fill="#c9a86a" stroke="#1d1811" stroke-width="1"/><rect x="148" y="24" width="5" height="16" fill="#c9a86a"/></g>
+        <text x="150" y="12" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#f5efdf" text-anchor="middle">5 YEARS</text>
+        <text x="150" y="42" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#e8b64c" text-anchor="middle">UPHELD</text>
+      </svg>
+      <div class="tag">Seoul &middot; Justice</div>
+      <h2>5-YEAR TERM UPHELD</h2>
+      <p>South Korea&rsquo;s top court upheld a <b>five-year term</b> for ex-first lady
+      <b>Kim Keon Hee</b> over luxury gifts for favours. <span class="src">Reuters, 3 Dec.</span></p>
+    </article>
+
+    <article class="cell">
+      <svg class="pic" width="206" height="46" viewBox="0 0 206 46">
+        <rect x="0" y="0" width="206" height="46" fill="#e9dfc6"/>
+        <circle cx="48" cy="23" r="17" fill="#e07b2e"/>
+        <text x="48" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#f5efdf" text-anchor="middle">&#8383;</text>
+        <path d="M96 10 L118 26 L140 14 L162 34" stroke="#b23a2e" stroke-width="3" fill="none"/>
+        <path d="M152 34 l10 0 -10 10 z" fill="#b23a2e"/>
+        <text x="176" y="14" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#b23a2e" text-anchor="middle">&minus;9%</text>
+        <text x="176" y="28" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1d1811" text-anchor="middle">GOLD UP</text>
+      </svg>
+      <div class="tag">Markets &middot; Crypto</div>
+      <h2>BITCOIN FALLS 9%</h2>
+      <p>Bitcoin fell <b>9%</b> after tech firms and the NSA urged <b>quantum-proof
+      encryption</b>; gold rose. <span class="src">CNBC, 3 Dec.</span></p>
     </article>
 
   </section>
 
   <!-- numbers -->
   <section class="numbers">
-    <span class="lbl">THE DAY IN NUMBERS</span> &nbsp; <b>30</b> stories &middot; <b>12</b> regions &middot; <b>4</b> killed in Kyiv &middot; <b>224</b> feared dead off Mauritania &middot; <b>3,915</b> declared dead in Nepal &middot; <b>177&ndash;65</b> India vote &middot; <b>+2.05&deg;C</b> November &middot; <b>$92.94</b> Brent
+    <span class="lbl">THE DAY IN NUMBERS</span> &nbsp; <b>41</b> stories &middot; <b>16</b> regions &middot; <b>4</b> killed in Kyiv &middot; <b>224</b> feared dead off Mauritania &middot; <b>3,915</b> declared dead in Nepal &middot; <b>+2.05&deg;C</b> November &middot; <b>Buffett, 96</b> &middot; <b>Bitcoin &minus;9%</b>
   </section>
 
   <!-- map -->
   <section class="map">
-    <svg width="924" height="54" viewBox="0 0 924 54">
+    <svg width="924" height="50" viewBox="0 0 924 54" preserveAspectRatio="none">
       <rect x="0" y="0" width="924" height="54" fill="#efe8d3"/>
       <!-- schematic continents -->
       <g fill="#d3c7a4" stroke="#b3a888" stroke-width="0.8">
@@ -377,7 +444,7 @@
         <path d="M542 4 L620 2 L700 4 L780 8 L822 14 L800 22 L760 24 L720 20 L680 18 L640 16 L600 14 L560 12 L546 8 z"/>
         <path d="M760 42 L800 38 L832 42 L820 50 L780 50 L760 46 z"/>
       </g>
-      <!-- numbered dots: 1 Kyiv 2 Hormuz 3 Oslo 4 Delhi 5 Kathmandu 6 Beijing 7 Nouadhibou 8 Kivu 9 Washington 10 Brasilia 11 Caracas 12 Mackay -->
+      <!-- numbered dots: 1 Kyiv 2 Hormuz 3 Oslo 4 Delhi 5 Kathmandu 6 Beijing 7 Nouadhibou 8 Kivu 9 Washington 10 Brasilia 11 Caracas 12 Mackay 13 Seoul 14 Addis Ababa 15 Omaha 16 Nairobi -->
       <g font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" text-anchor="middle">
         <g><circle cx="540" cy="11" r="6.5" fill="#b23a2e"/><text x="540" y="14" fill="#f5efdf">1</text></g>
         <g><circle cx="607" cy="21" r="6.5" fill="#b23a2e"/><text x="607" y="24" fill="#f5efdf">2</text></g>
@@ -391,9 +458,13 @@
         <g><circle cx="339" cy="39" r="6.5" fill="#b23a2e"/><text x="339" y="42" fill="#f5efdf">10</text></g>
         <g><circle cx="290" cy="28" r="6.5" fill="#b23a2e"/><text x="290" y="31" fill="#f5efdf">11</text></g>
         <g><circle cx="845" cy="41" r="6.5" fill="#b23a2e"/><text x="845" y="44" fill="#f5efdf">12</text></g>
+        <g><circle cx="795" cy="10" r="6.5" fill="#b23a2e"/><text x="795" y="13" fill="#f5efdf">13</text></g>
+        <g><circle cx="572" cy="28" r="6.5" fill="#b23a2e"/><text x="572" y="31" fill="#f5efdf">14</text></g>
+        <g><circle cx="150" cy="18" r="6.5" fill="#b23a2e"/><text x="150" y="21" fill="#f5efdf">15</text></g>
+        <g><circle cx="590" cy="40" r="6.5" fill="#b23a2e"/><text x="590" y="43" fill="#f5efdf">16</text></g>
       </g>
     </svg>
-    <div class="cap"><b>WHERE IT HAPPENED &mdash; 12 REGIONS:</b> 1 Kyiv &middot; 2 Hormuz &middot; 3 Oslo &middot; 4 Delhi &middot; 5 Kathmandu &middot; 6 Beijing &middot; 7 Nouadhibou &middot; 8 Kivu &middot; 9 Washington &middot; 10 Bras&iacute;lia &middot; 11 Caracas &middot; 12 Mackay</div>
+    <div class="cap"><b>WHERE IT HAPPENED &mdash; 16 REGIONS:</b> 1 Kyiv &middot; 2 Hormuz &middot; 3 Oslo &middot; 4 Delhi &middot; 5 Kathmandu &middot; 6 Beijing &middot; 7 Nouadhibou &middot; 8 Kivu &middot; 9 Washington &middot; 10 Bras&iacute;lia &middot; 11 Caracas &middot; 12 Mackay &middot; 13 Seoul &middot; 14 Addis &middot; 15 Omaha &middot; 16 Nairobi</div>
   </section>
 
   <!-- day timeline -->
@@ -408,48 +479,55 @@
     </div>
     <div class="slot">
       <div class="when">&#9728; Afternoon</div>
-      <p><b>Kim boards his train home</b>; <b>Europa Clipper</b> swings past Earth toward Jupiter.</p>
+      <p><b>Kim boards his train home</b>; <b>Buffett dies at 96</b>; <b>Europa Clipper</b> swings past Earth.</p>
     </div>
     <div class="slot">
       <div class="when">&#9790; Evening</div>
-      <p><b>Senate votes Epstein files</b>; Wall St closes mixed; <b>yen breaches 161</b> to the dollar.</p>
+      <p><b>Senate votes Epstein files</b>; <b>Bitcoin falls 9%</b>; <b>yen breaches 161</b> to the dollar.</p>
     </div>
   </section>
 
-  <!-- briefs 10-30 -->
+  <!-- briefs 14-41 -->
   <section class="briefs">
     <div class="col">
-      <p class="brief"><span class="n">10</span> <b>EU curbs Russian visas.</b> Ministers agree an 8-step plan to cut non-essential Russian travel to a minimum. <i>Reuters</i></p>
-      <p class="brief"><span class="n">11</span> <b>US jobless claims hit 181,000,</b> the lowest since 1969, in a surprisingly tight labour market. <i>UPI</i></p>
-      <p class="brief"><span class="n">12</span> <b>Europa Clipper flies past Earth,</b> ~3,200 km off Africa, calibrating nine instruments en route to Jupiter. <i>NASA</i></p>
-      <p class="brief"><span class="n">13</span> <b>1,700+ flee DR Congo.</b> Rebels push at least 1,725 people from South Kivu into Burundi in 72 hours. <i>IRC</i></p>
-      <p class="brief"><span class="n">14</span> <b>Brazil enacts security overhaul:</b> unified national policing and tougher anti-gang laws. <i>Rio Times</i></p>
-      <p class="brief"><span class="n">15</span> <b>M5.3 quake off Queensland.</b> A shallow tremor off Mackay rattled 1,700 km of coast; no tsunami threat. <i>ABC</i></p>
-      <p class="brief"><span class="n">16</span> <b>Pentagon: China tested a space weapon.</b> A kinetic anti-satellite test in late October, confirmed 2&ndash;3 Dec. <i>BBC</i></p>
+      <p class="brief"><span class="n">14</span> <b>EU curbs Russian visas.</b> Ministers agree an 8-step plan to cut non-essential Russian travel to a minimum. <i>Reuters</i></p>
+      <p class="brief"><span class="n">15</span> <b>US jobless claims hit 181,000,</b> the lowest since 1969, in a surprisingly tight labour market. <i>UPI</i></p>
+      <p class="brief"><span class="n">16</span> <b>Europa Clipper flies past Earth,</b> ~3,200 km off Africa, calibrating nine instruments en route to Jupiter. <i>NASA</i></p>
+      <p class="brief"><span class="n">17</span> <b>1,700+ flee DR Congo.</b> Rebels push at least 1,725 people from South Kivu into Burundi in 72 hours. <i>IRC</i></p>
+      <p class="brief"><span class="n">18</span> <b>Brazil enacts security overhaul:</b> unified national policing and tougher anti-gang laws. <i>Rio Times</i></p>
+      <p class="brief"><span class="n">19</span> <b>M5.3 quake off Queensland.</b> A shallow tremor off Mackay rattled 1,700 km of coast; no tsunami threat. <i>ABC</i></p>
+      <p class="brief"><span class="n">20</span> <b>Pentagon: China tested a space weapon.</b> A kinetic anti-satellite test in late October, confirmed 2&ndash;3 Dec. <i>BBC</i></p>
+      <p class="brief"><span class="n">21</span> <b>Strongest El Ni&ntilde;o since 1950</b> forecast by the UN weather agency; 49m more could face acute hunger by 2027. <i>WMO</i></p>
+      <p class="brief"><span class="n">22</span> <b>EU faults Meta on AI scam ads,</b> the Commission says, in a formal finding. <i>Reuters</i></p>
+      <p class="brief"><span class="n">23</span> <b>Trump signs energy permitting law,</b> a bipartisan bill to speed up energy projects. <i>AP</i></p>
     </div>
     <div class="col">
-      <p class="brief"><span class="n">17</span> <b>Strongest El Ni&ntilde;o since 1950</b> forecast by the UN weather agency. <i>WMO</i></p>
-      <p class="brief"><span class="n">18</span> <b>EU faults Meta on AI scam ads,</b> the Commission says, in a formal finding. <i>Reuters</i></p>
-      <p class="brief"><span class="n">19</span> <b>Trump signs energy permitting law,</b> a bipartisan bill to speed up energy projects. <i>AP</i></p>
-      <p class="brief"><span class="n">20</span> <b>BHP &amp; Lundin approve an $8.7bn copper-gold mine,</b> one of the decade&rsquo;s biggest. <i>Reuters</i></p>
-      <p class="brief"><span class="n">21</span> <b>Brent falls 2.5% to $92.94</b> on US supply; Wall St mixed, Nasdaq +0.3%, Dow +0.2%. <i>Reuters</i></p>
-      <p class="brief"><span class="n">22</span> <b>Yen breaches 161 to the dollar;</b> US and Japan hold foreign-exchange talks. <i>Reuters</i></p>
-      <p class="brief"><span class="n">23</span> <b>Six MPs back Eisenkot&rsquo;s bid to oust Netanyahu,</b> widening Israel&rsquo;s leadership fight. <i>Haaretz</i></p>
+      <p class="brief"><span class="n">24</span> <b>BHP &amp; Lundin approve an $8.7bn copper-gold mine,</b> one of the decade&rsquo;s biggest. <i>Reuters</i></p>
+      <p class="brief"><span class="n">25</span> <b>Brent falls 2.5% to $92.94</b> on US supply; Wall St mixed, Nasdaq +0.3%, Dow +0.2%. <i>Reuters</i></p>
+      <p class="brief"><span class="n">26</span> <b>Yen breaches 161 to the dollar;</b> US and Japan hold foreign-exchange talks. <i>Reuters</i></p>
+      <p class="brief"><span class="n">27</span> <b>Six MPs back Eisenkot&rsquo;s bid to oust Netanyahu,</b> widening Israel&rsquo;s leadership fight. <i>Haaretz</i></p>
+      <p class="brief"><span class="n">28</span> <b>Hezbollah supporters clash with the army in Beirut,</b> raising tensions in Lebanon. <i>Reuters</i></p>
+      <p class="brief"><span class="n">29</span> <b>Malaysia court acquits ex-PM Muhyiddin</b> of sedition in a high-court ruling. <i>Reuters</i></p>
+      <p class="brief"><span class="n">30</span> <b>Chess: Game 8 drawn;</b> Sindarov leads the World Championship 5&ndash;3. <i>FIDE</i></p>
+      <p class="brief"><span class="n">31</span> <b>DeepSeek limits open-source models,</b> tightening access to its newest releases. <i>Reuters</i></p>
+      <p class="brief"><span class="n">32</span> <b>China unveils a light stealth fighter,</b> a new single-engine design shown in public. <i>Reuters</i></p>
     </div>
     <div class="col">
-      <p class="brief"><span class="n">24</span> <b>Hezbollah supporters clash with the army in Beirut,</b> raising tensions in Lebanon. <i>Reuters</i></p>
-      <p class="brief"><span class="n">25</span> <b>Malaysia court acquits ex-PM Muhyiddin</b> of sedition in a high-court ruling. <i>Reuters</i></p>
-      <p class="brief"><span class="n">26</span> <b>Chess: Game 8 drawn;</b> Sindarov leads the World Championship 5&ndash;3. <i>FIDE</i></p>
-      <p class="brief"><span class="n">27</span> <b>DeepSeek limits open-source models,</b> tightening access to its newest releases. <i>Reuters</i></p>
-      <p class="brief"><span class="n">28</span> <b>China unveils a light stealth fighter,</b> a new single-engine design shown in public. <i>Reuters</i></p>
-      <p class="brief"><span class="n">29</span> <b>Venezuela&rsquo;s Gonz&aacute;lez returns from exile,</b> landing back in Caracas. <i>AP</i></p>
-      <p class="brief"><span class="n">30</span> <b>Joint force retakes Carrefour power plant</b> in Haiti, restoring power to the capital area. <i>AP</i></p>
+      <p class="brief"><span class="n">33</span> <b>Venezuela&rsquo;s Gonz&aacute;lez returns from exile,</b> landing back in Caracas. <i>AP</i></p>
+      <p class="brief"><span class="n">34</span> <b>Joint force retakes Carrefour power plant</b> in Haiti, restoring power to the capital area. <i>AP</i></p>
+      <p class="brief"><span class="n">35</span> <b>Kenya starts commercial oil output:</b> 20,000 barrels a day from Turkana, launched by President Ruto. <i>AFP</i></p>
+      <p class="brief"><span class="n">36</span> <b>PNG rejects Bougainville independence vote;</b> PM offers 15 years of self-government first. <i>RNZ</i></p>
+      <p class="brief"><span class="n">37</span> <b>UAE quits the Sudan peace Quad,</b> the four-nation group mediating the civil war. <i>Reuters</i></p>
+      <p class="brief"><span class="n">38</span> <b>Record storm floods California and Tijuana;</b> hundreds evacuated as rains swamp the border. <i>BBC</i></p>
+      <p class="brief"><span class="n">39</span> <b>Canada&rsquo;s Carney drops the 2030 climate target,</b> saying Canada will miss its Paris pledge. <i>BBC</i></p>
+      <p class="brief"><span class="n">40</span> <b>Tesla and SpaceX in merger talks,</b> aiming to agree a deal by Christmas, sources say. <i>CNBC</i></p>
+      <p class="brief"><span class="n">41</span> <b>Vatican panel finds abuse in religious orders:</b> 24,000 cases reported last year, victims gaslighted. <i>Al Jazeera</i></p>
     </div>
   </section>
 
   <!-- date check -->
   <section class="check">
-    <div class="row"><span class="lbl">DATE CHECK</span> &nbsp; Every story above happened or was <b>first reported Thursday 3 December 2026</b>. The Mauritania toll and Nepal declaration are 3 Dec announcements about earlier events.</div>
+    <div class="row"><span class="lbl">DATE CHECK</span> &nbsp; Every story above happened or was <b>first reported Thursday 3 December 2026</b>. The Mauritania toll and Nepal declaration are 3 Dec announcements about earlier events; the Kim Keon Hee ruling, Buffett death and Ethiopia vote are 3 Dec decisions.</div>
     <div class="row"><span class="lbl">NOT TODAY&rsquo;S NEWS</span> &nbsp; Spain&rsquo;s election (29 Nov) &middot; the third tanker claim (29 Nov) &middot; Pakistan&rsquo;s troop deployment (29 Nov) &middot; the space-weapon test was late Oct.</div>
   </section>
 
@@ -457,7 +535,7 @@
   <footer class="wire">
     <div class="label">Also today</div>
     <div class="text">Winter storm floods <b>67 Gaza tent camps</b>, 4,902 families affected
-    <span class="sep">&middot;</span> <b>30 stories &middot; 12 regions &middot; 10 drawn scenes &middot; day timeline</b></div>
+    <span class="sep">&middot;</span> <b>41 stories &middot; 16 regions &middot; 14 drawn scenes &middot; day timeline</b></div>
   </footer>
 
 </div></div>

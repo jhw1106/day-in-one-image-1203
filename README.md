@@ -6,9 +6,9 @@
 
 A make.fun [news-image-20261203](https://make.fun/bounty/news-image-20261203) entry: the whole
 of one day's world news — Thursday 3 December 2026 — summed up as a single broadsheet
-front page in one 1024×1024 image. **v2: 30 sourced stories across 12 regions, 10 drawn
-scenes, a world map, a morning-to-evening day timeline, and a two-way DATE CHECK** (v1 had
-12 stories and no map or timeline).
+front page in one 1024×1024 image. **v3: 41 sourced stories across 16 regions, 14 drawn
+scenes, a world map, a morning-to-evening day timeline, and a two-way DATE CHECK** (v2 had
+30 stories, 12 regions and 10 drawn scenes; v1 had 12 stories and no map or timeline).
 
 ## What the image shows
 
@@ -18,26 +18,31 @@ was the **third straight day** of daytime strikes on the capital, after Wednesda
 across Ukraine killed **24 people** and injured 90, hitting the opera and damaging the
 **German embassy**. Sources: AP / Reuters, 3 December 2026.
 
-**Eight illustrated stories:** the Strait of Hormuz tanker mine and US drone strikes (Reuters);
+**Twelve illustrated stories:** the Strait of Hormuz tanker mine and US drone strikes (Reuters);
 November the **first month past 2°C** at +2.05°C (Copernicus); **Kim Jong Un** wrapping up his
 Beijing visit (teleSUR); the migrant boat disaster off **Mauritania**, 224 feared dead of 395
 aboard (BBC / IOM); **Nepal** declaring 3,915 flood missing dead (Straits Times); the **Nobel
 Peace Prize chair ousted** (AP / Reuters); the US Senate voting to release **more Epstein
 files**, the Supreme Court sceptical of AR-15 bans, Nvidia's Huang grilled on China (Reuters);
 and the Houthi strike killing **Syria's navy chief**, with a Gaza force of 500 troops in 60
-days (AP).
+days (AP). New in v3: **Warren Buffett dies at 96** (BBC / CNBC); **Ethiopia votes to go
+presidential** in 2027, Abiy to become president in April (BBC / Al Jazeera); South Korea's
+top court upholding ex-first lady **Kim Keon Hee's five-year term** (Reuters); and **Bitcoin
+falling 9%** after tech firms and the NSA urged quantum-proof encryption (CNBC).
 
-**The day in numbers:** 30 stories · 12 regions · 4 killed in Kyiv · 224 feared dead off
-Mauritania · 3,915 declared dead in Nepal · 177–65 India vote · +2.05°C November · $92.94 Brent.
+**The day in numbers:** 41 stories · 16 regions · 4 killed in Kyiv · 224 feared dead off
+Mauritania · 3,915 declared dead in Nepal · +2.05°C November · Buffett, 96 · Bitcoin −9%.
 
-**Where it happened — a world map** with 12 numbered regions: Kyiv, Hormuz, Oslo, Delhi,
-Kathmandu, Beijing, Nouadhibou, Kivu, Washington, Brasília, Caracas, Mackay.
+**Where it happened — a world map** with 16 numbered regions: Kyiv, Hormuz, Oslo, Delhi,
+Kathmandu, Beijing, Nouadhibou, Kivu, Washington, Brasília, Caracas, Mackay, Seoul, Addis
+Ababa, Omaha, Nairobi.
 
 **Day timeline:** morning — Kyiv mall hit, Hormuz mine claim; midday — India votes 177–65,
 Nepal declares 3,915 dead, EU curbs Russian visas; afternoon — Kim boards his train home,
-Europa Clipper swings past Earth; evening — Senate votes Epstein files, yen breaches 161.
+Buffett dies at 96, Europa Clipper swings past Earth; evening — Senate votes Epstein files,
+Bitcoin falls 9%, yen breaches 161.
 
-**Briefs 10–30, each with its source:** EU curbs Russian visas; US jobless claims 181,000
+**Briefs 14–41, each with its source:** EU curbs Russian visas; US jobless claims 181,000
 (lowest since 1969); Europa Clipper's Earth flyby; 1,700+ flee DR Congo; Brazil's security
 overhaul; a M5.3 quake off Queensland; the Pentagon confirming China's space-weapon test;
 the strongest El Niño since 1950 forecast; the EU faulting Meta on AI scam ads; Trump signing
@@ -45,7 +50,11 @@ the energy permitting law; BHP & Lundin approving an $8.7bn mine; Brent at $92.9
 past 161; six MPs backing Eisenkot against Netanyahu; Hezbollah clashes in Beirut; Malaysia
 acquitting ex-PM Muhyiddin; chess Game 8 drawn (Sindarov leads 5–3); DeepSeek limiting
 open-source models; China unveiling a light stealth fighter; Venezuela's González returning
-from exile; a joint force retaking the Carrefour power plant in Haiti.
+from exile; a joint force retaking the Carrefour power plant in Haiti; Kenya starting
+commercial oil output (20,000 barrels a day); PNG rejecting the Bougainville independence
+vote; the UAE quitting the Sudan peace Quad; a record storm flooding California and Tijuana;
+Canada's Carney dropping the 2030 climate target; Tesla and SpaceX in merger talks; a Vatican
+panel finding abuse in religious orders (24,000 cases).
 
 **Date check:** every story above happened or was first reported **Thursday 3 December 2026**.
 The Mauritania toll and the Nepal declaration are 3 Dec announcements about earlier events.
@@ -57,10 +66,10 @@ Pentagon's confirmation).
 
 `design.html` is the broadsheet front page — HTML plus inline SVG illustration, rendered
 with headless Chromium (Playwright) to `entry.png`, exactly 1024×1024 and under 1 MiB. The
-render stamps a PNG tEXt chunk (`Stories: 30`) into the image so the program can tell the
-dense v2 picture from the sparser v1 render. `main.ts` (Node 22, standard library only)
+render stamps a PNG tEXt chunk (`Stories: 41`) into the image so the program can tell the
+dense v3 picture from the sparser v2 render. `main.ts` (Node 22, standard library only)
 verifies the picture — PNG signature, IHDR dimensions and checksum, every chunk's CRC, the
-"Stories: 30" stamp, a floor on compressed image data, a valid IEND tail — and copies it
+"Stories: 41" stamp, a floor on compressed image data, a valid IEND tail — and copies it
 byte-for-byte to the output directory, printing its SHA-256 so two runs can be confirmed
 identical from their logs. Running it twice writes the same bytes, and rendering twice
 writes the same bytes too.
